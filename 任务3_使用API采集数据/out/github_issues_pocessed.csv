@@ -1,0 +1,1001 @@
+﻿number,title,state,user.login,created_at,comments,labels
+4160,ENH/BUG: Rename of MultiIndex DataFrames does not work,open,aschilling,2013-07-08 13:52:55+00:00,26,3
+4674,ENH: Add decimal parameter to to_numeric,open,cancan101,2013-08-26 13:59:28+00:00,44,2
+4733,Accessing unused columns in pivot_table,open,wabee,2013-09-02 09:11:05+00:00,6,1
+4899,Series of unsigned dtype can't have diff() without upcast,open,alvorithm,2013-09-20 16:55:30+00:00,7,3
+5307,Parameter Name of startingMonth for QuarterEnd is Misleading,open,cancan101,2013-10-24 01:34:08+00:00,4,2
+6502,int_format in display options,open,hayd,2014-02-28 07:12:45+00:00,3,3
+6697,col.replace(dict) takes too much memory,open,jankatins,2014-03-24 11:06:01+00:00,39,2
+7049,Week Start/End Resamping: WS/WE frequencies,open,quasiben,2014-05-05 22:54:07+00:00,20,3
+7258,ENH/API: check for full rows of DataFrame with isin?,open,jorisvandenbossche,2014-05-28 09:07:25+00:00,10,3
+7267,ENH: Effecient resample/reindex by index,open,shura-v,2014-05-28 18:24:28+00:00,3,2
+7441,[ENH] Allow passing MetaData (or meta kwargs) to high-level SQL functions,open,aldanor,2014-06-12 13:40:50+00:00,16,2
+7449,DateOffset objects should support rollback on arrays,open,shoyer,2014-06-13 16:59:28+00:00,8,2
+7744,API: resample with PeriodIndex default span (start/end convention),open,jorisvandenbossche,2014-07-13 09:29:02+00:00,1,3
+7895,MultiIndex reindex should behave like Index.,open,rockg,2014-08-01 00:51:23+00:00,7,3
+7984,API to_sql method doesn't provide the option to specify unique indexes,open,manistal,2014-08-11 16:58:51+00:00,11,2
+8141,API: Consistency in prefix / prefix_sep,open,TomAugspurger,2014-08-29 17:21:38+00:00,2,2
+8435,DEPR: QuarterBegin and BQuarterBegin return days that are not quarter beginnings,open,nimishgautam,2014-10-01 14:32:33+00:00,24,2
+8524,Klib upgrade (factorizing performance increase),open,CarstVaartjes,2014-10-09 21:50:24+00:00,19,1
+8712,ENH: support Categorical hist plotting,open,jreback,2014-11-02 15:06:20+00:00,3,3
+8747,get start and end of regex match in dataframe,open,teese,2014-11-06 17:05:22+00:00,9,3
+8829,Pandas Series should provide to_html method,open,s-celles,2014-11-16 08:27:31+00:00,13,2
+9084,ENH: support index=True for SQL io.sql.get_schema,open,jorisvandenbossche,2014-12-15 16:21:49+00:00,2,2
+9340,API: Interpolate at new values,open,rubennj,2015-01-22 22:10:34+00:00,38,2
+9397,Shortcut for getting examples of the first few groups from a GroupBy?,open,shoyer,2015-02-02 21:22:23+00:00,7,2
+9448,API: consistent float_format specification,open,jorisvandenbossche,2015-02-09 10:59:59+00:00,3,4
+9514,BUG: DataFrame.unstack() does not properly sort list of levels,open,seth-p,2015-02-18 22:06:57+00:00,7,3
+9519,"API: Please make "".loc"" return type depend on index, not on specific labels",open,toobaz,2015-02-19 07:28:54+00:00,14,5
+9528,BUG: Resample upsampling return NaNs,open,KevinLourd,2015-02-19 22:57:28+00:00,6,3
+9585,ENH: groupby aggregate with multi-level columns,open,jorisvandenbossche,2015-03-04 09:24:38+00:00,1,2
+9712,to_csv and bytes on Python 3.,open,jseabold,2015-03-23 18:21:21+00:00,12,3
+9729,"""Bad"" lines with too few fields",open,Noxville,2015-03-25 17:18:20+00:00,10,2
+9823,"Corrwith when ""other"" has different columns",open,olgabot,2015-04-06 22:46:50+00:00,6,2
+9909,pandas scatter plot: Secondary axis overrides primary,open,JohnNapier,2015-04-15 20:03:12+00:00,4,2
+9960,Status of io.sql.get_schema as public function?,open,jorisvandenbossche,2015-04-21 07:51:09+00:00,26,3
+10030,weighted mean,open,bgrayburn,2015-04-30 15:24:04+00:00,55,2
+10128,ENH: Support groupby.resample chained operations on MultiIndexed DataFrames,open,neiseman,2015-05-13 20:05:26+00:00,5,3
+10187,API: concat of frames with multi-index with non-matching names,open,jorisvandenbossche,2015-05-21 15:21:30+00:00,5,3
+10309,New feature/enhancement request: Merge dataframes where one value is between two others,open,stoffprof,2015-06-08 08:18:24+00:00,4,2
+10415,Add to_fwf support,open,cancan101,2015-06-23 17:23:30+00:00,5,2
+10446,DOC: splitting the IO docs into separate pages,open,jorisvandenbossche,2015-06-26 12:55:57+00:00,8,1
+10449,Upsampling a time-series is missing an option to properly deal with the end,open,filmor,2015-06-26 18:21:09+00:00,10,3
+10461,API: MultiIndex.get_level_values should have label only / level only mode?,open,sinhrks,2015-06-28 01:04:10+00:00,9,3
+10552,BUG: DataFrame.loc with a MultiIndex does not always collapse scalar levels,open,shoyer,2015-07-11 21:18:36+00:00,3,3
+10715,DOC: limit error traceback to one line for expected exceptions,open,jorisvandenbossche,2015-08-01 00:25:57+00:00,3,2
+10798,ENH: Support datetime.date in Period Index,open,max-sixty,2015-08-11 19:56:02+00:00,3,5
+10816,API: select levels of a MultiIndex,open,jorisvandenbossche,2015-08-13 19:53:42+00:00,8,4
+11053,API: consider deprecating DataFrame.hist in favor of DataFrame.plot.hist,open,shoyer,2015-09-10 21:29:48+00:00,13,4
+11076,"DataFrame.plot() with secondary_y is missing y-axis gridlines, has x-axis gridlines above data",open,msm595,2015-09-12 16:51:35+00:00,1,2
+11250,ENH: add axis argument to .drop_duplicates and .duplicated,open,121onto,2015-10-06 03:21:46+00:00,15,2
+11292,Export to excel for multiindex columns,open,sidoqi,2015-10-12 03:41:58+00:00,17,3
+11357,BUG? Consistency of column parsing,open,chris-b1,2015-10-17 17:13:24+00:00,1,4
+11446,ENH: Support returning the same dtype as the caller for window ops (including extension dtypes),open,sandhujasmine,2015-10-27 21:42:07+00:00,2,4
+11889,API: different default for `header` kwarg in read_csv vs read_excel,open,jorisvandenbossche,2015-12-23 14:59:11+00:00,1,5
+11938,"API: .snap, xref Second().rollback(ts), rollforward(ts), onOffset(ts) does not change the timestamp",open,yonil7,2016-01-01 13:51:36+00:00,13,2
+11953,BUG: fillna('') does not replace NaT,open,jreback,2016-01-04 14:38:12+00:00,18,3
+11979,BUG: MultiIndex.set_names loses name,open,TomAugspurger,2016-01-07 04:48:14+00:00,8,3
+12210,pivot_table throws exception with multiple aggregations per column and margins=True,open,grutts,2016-02-02 19:21:36+00:00,16,2
+12319,API: should reindex on a level introduce NaNs for missing entries per label of other levels?,open,jorisvandenbossche,2016-02-13 12:35:14+00:00,6,4
+12341,Categorical data not supported in plots of parallel coordinates,open,tantrev,2016-02-16 06:46:51+00:00,14,3
+12351,BUG: resample by BusinessHour raises ValueError,open,scari,2016-02-16 16:16:43+00:00,8,3
+12648,ENH:  cumcount() for DataFrames and Series,open,johne13,2016-03-16 23:09:33+00:00,39,2
+12693,df.duplicated and drop_duplicates raise TypeError with unhashable values.,open,Abrosimov-a-a,2016-03-22 17:32:44+00:00,5,3
+12826,resample() / DatetimeIndexResampler is not resampling according to the given frequency rule,open,gabrielcnr,2016-04-08 10:41:54+00:00,3,3
+12828,API: extend resample to handle non-datetime numeric axes?,open,shoyer,2016-04-08 16:29:21+00:00,1,2
+12884,ENH: PeriodIndex resampling redux,open,max-sixty,2016-04-12 22:56:01+00:00,1,3
+13049,EHN: Improve type handling in read_sql and read_sql_table,open,rsdenijs,2016-05-01 18:30:07+00:00,18,3
+13094,ERR: warning on merging on unequal levels for an Index,open,l736x,2016-05-05 16:20:59+00:00,7,3
+13152,"""groups"" attribute has unexpected value for TimeGrouper groupby or resample",open,shoyer,2016-05-12 05:47:10+00:00,1,2
+13371,merge on index vs merge on column - different NaN handling,open,ialong,2016-06-05 20:55:14+00:00,11,3
+13649,Not working set_index with drop,open,VelizarVESSELINOV,2016-07-14 01:30:40+00:00,6,2
+13799,"Joining on a column, not index, gives erroneous result",open,Dmitrii-I,2016-07-26 06:53:10+00:00,5,4
+13818,DataFrame - Add chunksize to from_records(),open,achapkowski,2016-07-27 13:03:50+00:00,17,2
+14008,BUG: PeriodIndexGrouper fails with Grouper selection,open,chris-b1,2016-08-16 02:42:01+00:00,3,5
+14070,DatetimeIndex.to_period does not support multiple of frequencies,open,sdementen,2016-08-23 04:50:53+00:00,5,3
+14210,Option to Raise Exception on Unmapped Value in Series.map,open,cancan101,2016-09-13 02:22:20+00:00,8,4
+14235,BUG: Python operator 'in' behaves in two different ways on Series object,open,griai,2016-09-16 07:19:11+00:00,23,2
+14358,read_json Raises AttributeError with Valid JSON as Input,open,craymichael,2016-10-05 18:53:17+00:00,2,2
+14493,ENH: Add sparse option in pivot_table  / pivot / unstack,open,yupbank,2016-10-25 20:25:09+00:00,10,3
+14579,"Non-breaking spaces are printed as whitespace, but handled internally as `\xa0`",open,aechase,2016-11-03 17:53:08+00:00,8,2
+14608,Feature Request: expose full DOM nodes to converters in html_read,open,Amaelb,2016-11-07 22:23:04+00:00,12,2
+14624,IndexError using converters in read_html,open,Amaelb,2016-11-09 13:19:05+00:00,3,2
+14672,Add an option not to sort levels in MultiIndex.from_product?,open,shoyer,2016-11-16 21:29:16+00:00,6,2
+14772,ENH: Timestamp/DTI. to epoch time,open,jreback,2016-11-30 11:26:01+00:00,13,2
+14829,API: allow DataFrame.rename to take a list-like of colums,open,chris-b1,2016-12-08 16:40:49+00:00,16,2
+14833,MultiIndex searchsorted fails,open,Anaphory,2016-12-08 18:04:17+00:00,17,3
+15060,ENH: allow pd.merge / join to create a MultiIndex result for columns,open,jreback,2017-01-04 19:39:19+00:00,8,2
+15069,qcut can fail for highly discontinuous data distributions,open,wesm,2017-01-05 20:16:07+00:00,6,2
+15070,pd.DataFrame.and_ is not exposed,open,Erotemic,2017-01-05 21:57:28+00:00,5,2
+15071,API/CLN: timeseries plotting,open,jorisvandenbossche,2017-01-05 23:09:09+00:00,4,4
+15074,Inconsistent plotting and crashing python on plotting with irregular time series,open,vfilimonov,2017-01-06 12:54:11+00:00,1,3
+15198,API: .str ops on category should return category if result is non-boolean,open,jreback,2017-01-23 18:23:00+00:00,4,4
+15226,read_sql index_col does not accept tuple,open,prensing,2017-01-25 16:43:54+00:00,1,2
+15229,ENH: string sql query passed to read_sql_query should be wrapped in sqlalchemy.text when using an sqlalchemy engine,open,haleemur,2017-01-25 21:24:56+00:00,6,2
+15392,DataFrame.to_excel with xlsxwriter and constant_memory makes most of the cells empty,open,mhooreman,2017-02-14 12:25:37+00:00,6,2
+15394,Grayscale-friendly cheatsheet ,open,ralienpp,2017-02-14 14:04:09+00:00,6,1
+15438,Adding support for indexing a MultiIndex with a DataFrame and/or bi-dimensional np.array,open,toobaz,2017-02-17 15:41:38+00:00,6,3
+15472,Indexing a MultiIndex with a (Multi)Index,open,toobaz,2017-02-22 01:04:08+00:00,3,3
+15524,BUG: read_csv returns object dtype for dates in empty frame,open,adbull,2017-02-27 21:48:25+00:00,26,3
+15533,ENH: standardize fill_value behavior across the API,open,ResidentMario,2017-02-28 21:00:17+00:00,19,5
+15663,ENH: support Period.__contains__,open,jreback,2017-03-12 17:18:38+00:00,13,2
+15669,"API: read_csv parsing of quoted ""NA"" value as NaN",open,jorisvandenbossche,2017-03-13 14:36:11+00:00,5,4
+15836,API: to_datetime with ordinals and no unit,open,chris-b1,2017-03-29 15:10:29+00:00,8,4
+15874,Plotting on a datetime axis with different levels of granularity creates misleading plots,open,nedyoxall,2017-04-03 12:12:13+00:00,3,2
+15920,BUG: partial slicing with a Timestamp on PeriodIndex,open,ocschwar,2017-04-06 11:39:06+00:00,10,3
+16267,ENH: resample - upsampling on level,open,jreback,2017-05-06 12:40:05+00:00,0,3
+16286,line number is misleading in parsing long invalid CSV,open,michalsustr,2017-05-08 16:39:29+00:00,5,2
+16328,BUG: Bins are unexpected for qcut when the edges are duplicated,open,artturib,2017-05-11 12:48:22+00:00,9,2
+16367,"pd.crosstab, categorical data and missing instances",open,peisenha,2017-05-16 12:43:37+00:00,16,3
+16396,Incoherent behavior when ambiguously indexing MultiIndexed DataFrame with slice or list,open,toobaz,2017-05-20 08:00:44+00:00,3,3
+16480,"API: merge will cast keys to min dtype, rather than upcast for mixed (integer) dtypes",open,jreback,2017-05-24 12:56:15+00:00,1,3
+16492,No way with to_json to write only date out of datetime,open,toobaz,2017-05-25 09:03:50+00:00,14,2
+16585,qcut doesn't always properly distribute across bins,open,AndrewRook,2017-06-02 17:47:19+00:00,3,2
+16837,numpy vs pandas: different estimation of covariance in presence of nan values,open,asdf8601,2017-07-06 15:48:40+00:00,8,4
+16864,BUG: One item lists are assigned into dataframes as single items,open,elielhojman,2017-07-09 13:58:23+00:00,1,3
+17029,Asymmetric behavior between index and columns when getting incomplete label,open,toobaz,2017-07-19 16:29:56+00:00,6,3
+17098,Why does autocorrelation_plot() generate plots where auto-correlation proportionally decrease with lag?,open,dokteurwho,2017-07-27 14:45:51+00:00,4,3
+17123,Unstacking a MultiIndex with integer names is ambiguous,open,mroeschke,2017-07-30 16:49:29+00:00,4,4
+17211,DISCUSSION: Add format parameter to .astype when converting to str dtype,open,topper-123,2017-08-10 09:23:11+00:00,19,4
+17232,Better display of negative Timedelta,open,s-celles,2017-08-11 19:57:46+00:00,9,3
+17245,Strict parsing for read_fwf,open,eoghanmurray,2017-08-14 09:44:39+00:00,5,2
+17246,Index Constructors inferring output from data,open,TomAugspurger,2017-08-14 11:03:04+00:00,9,4
+17309,TypeError: unhashable type: 'dict' when using apply/transform?,open,randomgambit,2017-08-22 14:44:01+00:00,29,4
+17406,pd.DataFrame.__deepcopy__ is does not work when elements are lists (nested),open,mortonjt,2017-08-31 23:59:59+00:00,12,2
+17477,Result of groupby -> select -> nlargest duplicates index levels,open,JamesOwers,2017-09-08 16:31:57+00:00,3,3
+17553,Improve plotting Timedelta on y-axis (Timedelta string representation),open,s-celles,2017-09-15 21:09:57+00:00,7,3
+17676,Simultaneously melt multiple columns,open,tdpetrou,2017-09-25 23:50:32+00:00,3,2
+17791,ENH: Add DatetimeIndexResampler.nlargest,open,edschofield,2017-10-05 04:38:34+00:00,10,3
+17834,Please add force_suffixes to pandas.merge(),open,sorenwacker,2017-10-10 09:03:54+00:00,23,2
+17868,resample().interpolate() should not fill pre-existing NaNs,open,shoyer,2017-10-13 23:38:46+00:00,0,3
+17898,Last day of month should group with that month,open,louispotok,2017-10-16 18:26:08+00:00,7,2
+17928,API: should Series.get be strictly label based or allow positional?,open,jorisvandenbossche,2017-10-20 14:08:06+00:00,2,3
+17931,MultiIndex with NaNs reported as non sorted,open,louridas,2017-10-20 20:26:55+00:00,3,3
+18030,Pandas pivot_table MultiIndex and dropna=False generates all combinations of modalities instead of keeping existing one only,open,jlandercy,2017-10-30 10:44:50+00:00,14,2
+18066,Styling console/terminal output,open,s-celles,2017-11-01 17:20:21+00:00,18,2
+18084,groupby.Transform Aggregation into Collections returns individual elements (unless added or string concatenated),open,yvanaquino,2017-11-02 22:28:10+00:00,4,5
+18103,"Behavior of new df.agg, df.transform and df.apply is very inconsistent",open,memeplex,2017-11-04 02:52:31+00:00,3,3
+18286,Whitespace Normalization by Default in _HtmlFrameParser,open,mikewolfd,2017-11-14 18:43:28+00:00,2,2
+18566,BUG: Converters handling inconsistent with usecols,open,fortooon,2017-11-29 17:04:08+00:00,5,2
+18571,Unexpected plot() matplotlib time shift,open,Grismar,2017-11-30 01:07:12+00:00,1,3
+18687,"bug: plot two lines, unordered xlabels with type str ",open,boeddeker,2017-12-08 09:53:22+00:00,8,2
+18774,Resample for discrete values,open,mullenkamp,2017-12-14 03:40:12+00:00,6,2
+18971,Asymmetry between groupby([groupers]) and groupby(grouper).resample,open,TomAugspurger,2017-12-28 15:24:04+00:00,0,3
+18988,Management of null values as index names,open,toobaz,2017-12-29 15:02:02+00:00,4,3
+19110,DataFrame.loc[] prioritizes columns when setting with missing label,open,toobaz,2018-01-06 20:47:43+00:00,5,3
+19254,Groupby.mode() - feature request,open,j-musial,2018-01-15 19:39:21+00:00,17,3
+19261,Standardize pandas metadata for table schema and parquet,open,TomAugspurger,2018-01-16 00:48:40+00:00,1,4
+19278,Behaviour of Categorical inputs to sparse data structures,open,jnothman,2018-01-17 07:32:46+00:00,8,3
+19284,Series index silently ignored when used as boolean mask to df.columns,open,tomsyouruncle,2018-01-17 17:37:15+00:00,0,3
+19394,ENH: Include dtypes in DataFrame repr column headers,open,tui-rob,2018-01-25 16:14:01+00:00,1,2
+19480,Features which Interval / IntervalIndex should probably have,open,alexlenail,2018-01-31 19:00:35+00:00,6,2
+19542,Grouper should support key from index name (just like groupby supports grouping by index names),open,Dr-Irv,2018-02-05 21:28:44+00:00,5,2
+19547,to_dict('index'): header=False,open,ax3l,2018-02-06 10:41:23+00:00,2,1
+19570,API: should apply also follow result_type for axis=0 ?,open,jorisvandenbossche,2018-02-07 13:40:30+00:00,0,4
+19571,"API: should apply(..., result_type='reduce') be honored for Series return value",open,jorisvandenbossche,2018-02-07 13:50:30+00:00,2,3
+19618,ENH: Series.str.get_dummies should defer to pd.get_dummies and pass thru args,open,randomgambit,2018-02-09 13:55:43+00:00,9,4
+19647,"dtype-unaware (empty) objects (""any"" dtype)",open,toobaz,2018-02-11 17:37:14+00:00,0,3
+19710,DOC: develop a set of standard example DataFrames for use in docstring examples,open,jorisvandenbossche,2018-02-15 09:31:51+00:00,13,2
+19850,Transfer _metadata from Subclassed DataFrame to Subclassed Series,open,jaumebonet,2018-02-22 22:26:48+00:00,11,3
+19866,API: update Series.apply to follow changes in DataFrame.apply,open,jorisvandenbossche,2018-02-23 13:13:36+00:00,0,3
+19940,Behavior of pivot table labeling is inconsistent between list and tuple for aggfunc,open,Quenty,2018-02-28 17:40:48+00:00,3,2
+20042,BUG: Incorrect outer join when merging multi-index with a single-index,open,kylebarron,2018-03-07 18:26:04+00:00,1,3
+20110,CLN: remove fastpath & verify_integrity from constructors,open,jreback,2018-03-10 11:50:15+00:00,8,3
+20369,merge_asof on multiple columns?,open,lorenzori,2018-03-15 17:48:51+00:00,17,2
+20427,ENH: convert masked arrays for Series,open,alorenzo175,2018-03-20 20:48:26+00:00,5,4
+20507,BUG: Series index names not assigned to None when mismatching during addition,open,Dr-Irv,2018-03-27 20:46:08+00:00,9,3
+20513,Feature request: Let reindex fill with per-column methods,open,epa095,2018-03-28 08:29:19+00:00,5,1
+20521,ENH  adding metadata argument to DataFrame.to_parquet,open,JacekPliszka,2018-03-28 17:23:03+00:00,14,3
+20525,read_sql should convert Numeric to decimals,open,postelrich,2018-03-28 20:56:33+00:00,9,3
+20612,Serialization / Deserialization of ExtensionArrays (mainly JSON),open,TomAugspurger,2018-04-04 16:55:02+00:00,17,3
+20665,API: groupby-apply with on a DataFrame returning a Series can have misleading inference,open,jreback,2018-04-12 11:41:08+00:00,0,3
+20769,"pd.merge: MultiIndex column label mistakenly classified as ""not unique""",open,Mofef,2018-04-20 16:58:30+00:00,6,3
+20828,ENH: read_excel respect Excel text type for numbers,open,shabie,2018-04-26 08:28:10+00:00,7,2
+20831,Surprising and inconsistent results when adding two `Series` which both contain duplicate labels.,open,mdickinson,2018-04-26 12:21:36+00:00,2,3
+20845,str.cat should return categorical data for categorical caller,open,h-vetinari,2018-04-27 14:58:37+00:00,2,4
+20981,DataFrame groupby.aggregate.to_dict() to JSON-compatible nested dict or list,open,admercs,2018-05-08 21:23:45+00:00,8,1
+21091,Repeated level indexes/names make reset_index() and others misbehave,open,toobaz,2018-05-16 18:10:11+00:00,1,3
+21120,Index.droplevel when names are tuples,open,toobaz,2018-05-18 16:06:09+00:00,1,4
+21140,"Add Timedelta Support to JSON Reader with orient=""table""",open,WillAyd,2018-05-20 01:44:52+00:00,4,2
+21192,groupby.apply modifies the index of an empty series,open,jluttine,2018-05-24 13:31:04+00:00,3,3
+21233,pd.cut() with user-specified labels and bins arguments does not use user-provided labels,open,jisungk,2018-05-28 22:29:25+00:00,5,3
+21255,DataFrame.unstack() drops columns if dataframe is empty,open,dwt,2018-05-30 09:00:10+00:00,3,2
+21290,DataFrame.plot doesn't handle axis titles for sharex=row correctly,open,Austrianguy,2018-06-01 23:58:15+00:00,3,2
+21329,ENH: allow lists/sets in fillna,open,h-vetinari,2018-06-05 19:32:42+00:00,8,3
+21337,DataFrame rows printed incorrectly as ... (ellipsis) in v0.23,open,greglandrum,2018-06-06 07:32:41+00:00,16,3
+21357,ENH: adding .unique() to DF (or return_inverse for duplicated),open,h-vetinari,2018-06-07 17:17:39+00:00,14,2
+21559,merge_asof fails to coerce float types,open,crepererum,2018-06-20 14:12:56+00:00,2,3
+21574,Can set but not get item with tuple index,open,jebob,2018-06-21 12:58:36+00:00,6,3
+21677,API: unclear what integer level name references: name or position?,open,jorisvandenbossche,2018-06-29 12:03:51+00:00,8,4
+21684,ENH: set_index for Series,open,h-vetinari,2018-06-29 17:01:17+00:00,3,1
+21685,ENH/API: allow different values for labels/index in DF.reindex __OR__ raise error,open,h-vetinari,2018-06-29 17:23:28+00:00,14,1
+21720,BUG: df.duplicated treats None as np.nan in object columns,open,h-vetinari,2018-07-03 19:12:12+00:00,7,3
+21784,Clearly document what a list-like is,open,toobaz,2018-07-07 08:09:36+00:00,9,2
+21858,ENH: add inplace-kwarg to update,open,h-vetinari,2018-07-11 15:16:44+00:00,6,4
+21859,"DEPR: combine_first (replace with update(..., join='outer'); for both Series/DF)",open,h-vetinari,2018-07-11 15:17:32+00:00,8,3
+21890,Why is dropna default value is True in value_counts() methods/functions ?,open,adrienpacifico,2018-07-13 07:24:27+00:00,6,5
+21901,API: Implement interval-point joins,open,jschendel,2018-07-13 21:20:12+00:00,2,3
+21963,df.groupby(.).plot.scatter() creates multiple plots,open,toobaz,2018-07-18 06:13:25+00:00,2,2
+21969,Pivot_table drop rows whose entries are all NaN,open,noob-saibot,2018-07-18 12:04:19+00:00,4,3
+21998,"ENH: Interval type should support intersection, union & overlaps & difference",open,haleemur,2018-07-20 16:20:54+00:00,4,3
+22025,Refactor from_records to load data in an efficient way,open,datapythonista,2018-07-23 14:03:53+00:00,6,3
+22056,value_counts bin limit truncation,open,Adam-D-Lewis,2018-07-25 21:09:28+00:00,2,3
+22080," ""TypeError: unorderable types"" in Python3 when initializing Categorical with array values including tuples #15457 ",open,toobaz,2018-07-27 10:17:01+00:00,2,5
+22102,Expanded `df.apply` returns empty `DataFrame` if `df` has no columns,open,madman-bob,2018-07-28 14:33:42+00:00,3,2
+22183,GroupBy plotting functionality differs for line and scatter,open,jadolfbr,2018-08-02 22:33:27+00:00,0,3
+22222,ENH: groupby.hist bins don't match,open,javadnoorb,2018-08-06 17:38:13+00:00,2,3
+22278,Are multiple callable/dict groupers allowed in groupby?,open,toobaz,2018-08-11 08:26:06+00:00,1,2
+22317,Request to add more date formats in to_json method,open,chankeypathak,2018-08-13 17:21:28+00:00,4,2
+22410,Feature Request: merge_asof with interpolation,open,JoaoAparicio,2018-08-18 19:13:35+00:00,4,2
+22466,"`.align()` sorts indexes when they differ, does not sort otherwise",open,ipozdeev,2018-08-22 14:59:52+00:00,1,1
+22496,"Add support for ""regex"" library",open,pmav99,2018-08-24 07:38:30+00:00,22,2
+22524,BUG: Weird console formatting defaults,open,wesm,2018-08-28 00:53:35+00:00,27,2
+22669,Feature: Qcut when passed labels and duplicates='drop' should drop corresponding labels,open,olveirap,2018-09-11 21:05:59+00:00,12,2
+22720,Reading SAS time variables,open,sasutils,2018-09-15 16:06:24+00:00,9,3
+22791,ExtensionDtype API for preferred type when converting to NumPy array ,open,TomAugspurger,2018-09-20 16:13:02+00:00,13,4
+22807,"When exported to CSV file, category data should be considered non numeric",open,pauloneves,2018-09-22 21:17:44+00:00,2,2
+22812,ENH: coalesce-method (upgrade for update/combine_first),open,h-vetinari,2018-09-23 14:07:41+00:00,11,3
+22815,Implement ISO8601 durations as addition for Offset Aliases,open,Haigutus,2018-09-24 06:36:26+00:00,4,3
+22823,str.isalpha() returning NaN instead of bool values,open,kaybhutani,2018-09-24 20:55:28+00:00,6,2
+22853,Add chunksize support to to_json,open,julienfr112,2018-09-27 12:41:54+00:00,3,2
+22911,Feature - Adding Dataframe applicability to some Series string methods,open,kaybhutani,2018-09-30 18:51:28+00:00,6,2
+22921,Merged index is different if left-hand dataframe is empty,open,carlfischerjba,2018-10-01 09:35:34+00:00,3,2
+23002,ENH: allow rolling with non-numerical (eg string) data,open,randomgambit,2018-10-05 02:27:33+00:00,20,3
+23137,Safely sort by columns when index overlaps,open,mrocklin,2018-10-13 18:58:19+00:00,2,2
+23191,"Bitwise operations have inconsistent behavior, different from numpy",open,cyrusmaher,2018-10-16 22:38:55+00:00,1,3
+23234,Strange implicit string to datetime coercion during pd.Series comparisons,open,AbdouSeck,2018-10-19 00:11:22+00:00,7,3
+23251,"API: Allow use of keep=""all"" in duplicated",open,svenharris,2018-10-20 16:44:42+00:00,7,2
+23328,inconsistent float rounding in to_json,open,urdvr,2018-10-25 10:53:58+00:00,2,2
+23594,Add support for extra formats to all .strftime() methods.,open,ngnpope,2018-11-09 10:48:22+00:00,2,3
+23595,ENH: Method to recover IntervalIndex when reloaing plain-text files,open,benkrikler,2018-11-09 11:33:33+00:00,4,4
+23670,Rethinking ``to_flat_index`` on flat ``Index``,open,toobaz,2018-11-13 17:29:10+00:00,11,3
+23853,REF/CLN: ops boilerplate,open,jbrockmendel,2018-11-22 02:31:37+00:00,2,4
+23887,Let MultiIndex accept a list-like as input,open,topper-123,2018-11-24 22:07:48+00:00,6,4
+24046,API: capabilities of df.set_index,open,h-vetinari,2018-12-02 13:11:10+00:00,80,1
+24267,Feature-Request: Allow lambda function with different columns in transform,open,harlecin,2018-12-13 13:06:43+00:00,3,3
+24385,Series / DataFrame constructors inconsistent with data=None and dtype,open,TomAugspurger,2018-12-21 17:22:35+00:00,5,4
+24468,read_csv should default to index_col = 0,open,itko,2018-12-28 17:15:35+00:00,15,5
+24662,dtype for tz-naive DatetimeArray and TimedeltaArray,open,TomAugspurger,2019-01-07 15:54:55+00:00,12,6
+24702,is_list_like should return false for tuples,open,toobaz,2019-01-10 13:30:39+00:00,3,4
+24766,read_html ignores paragraphs in table cells,open,sasan00,2019-01-14 16:00:26+00:00,17,2
+24786,df.groupby(df.index) drops index info when df has a MultiIndex,open,rben01,2019-01-15 19:04:20+00:00,2,4
+24831,wide_to_long orders the column corresponding to the j parameter inconsistently,open,timgeb,2019-01-18 20:13:28+00:00,4,4
+24877,API: ExtensionArray.astype to only return extension arrays ?,open,jorisvandenbossche,2019-01-22 13:31:28+00:00,13,6
+24982,RecursionError with using a list or tuple as 'other' in .where or .mask,open,gwerbin,2019-01-28 17:29:01+00:00,3,2
+25284,Empty string as subindex changes the shape,open,impact27,2019-02-12 15:23:35+00:00,1,3
+25449,read_excel throws ValueError: cannot specify usecols when specifying a multi-index header,open,matthiastns,2019-02-26 15:25:27+00:00,27,3
+25658,df.set_index with drop=False by default create a dataframe ambiguous for df.sort_values,open,datatravelgit,2019-03-11 13:34:35+00:00,5,2
+25803,Should DatetimeIndex indexing with strings ever raise KeyError?,open,shoyer,2019-03-20 16:18:35+00:00,4,3
+25831,Can't sort DataFrame when level=[] and sort_remaining=False,open,dlsun,2019-03-22 07:08:00+00:00,7,2
+25996,KeyErrors are inconsistent and too verbose,open,naught101,2019-04-05 02:55:28+00:00,4,2
+26186,Inconsitent index for plot,open,Jeanselme,2019-04-22 21:07:46+00:00,3,2
+26213,Joining an empty DataFrame with 'on' argument can result in an invalid DataFrame,open,robertmollitor,2019-04-26 03:11:15+00:00,2,2
+26253,DateFormatter('%Y') for x-axis labels gives strange output for a specific date value,open,davehemming,2019-05-01 03:21:28+00:00,7,2
+26380,ENH: Implementing NEP 18's __array_function__,open,jakirkham,2019-05-14 00:37:27+00:00,11,3
+26539,ENH: Supporting rolling aggregations of datetime data,open,JayMan91,2019-05-27 17:33:09+00:00,9,4
+26560,Feature request: make get_dummies() better usable for data frames with multi-index columns,open,normanius,2019-05-29 11:18:47+00:00,1,1
+26636,Enhancement request:  read_html() parameter to control contents of DataFrame,open,thedatadoc,2019-06-03 17:15:18+00:00,21,2
+26692,If tuples used as index pd.read_json( orient='split') does not read file saved by df.to_json(orient='split),open,achatrian,2019-06-06 15:00:11+00:00,2,2
+26742,ENH: allow prepending indices using set_index,open,nicodv,2019-06-08 21:21:48+00:00,13,3
+26837,Refactor format_array in pandas\io\formats\format.py,open,simonjayhawkins,2019-06-13 19:22:17+00:00,22,4
+26969,ValueError in series.py when using transform on groupby object,open,PeterJPRoche,2019-06-20 15:36:48+00:00,6,3
+27019,DOC: Add glossary to the documentation,open,datapythonista,2019-06-24 14:26:44+00:00,7,1
+27035,Unstable hashtable / duplicated algo for object dtype,open,jorisvandenbossche,2019-06-25 13:14:27+00:00,6,2
+27248,DataFrame.__setitem__ with MultiIndex fails when expanding with new key,open,jottbele,2019-07-05 12:00:44+00:00,2,4
+27328,Allow some way of specifying 'isoformat' as the 'date_format' parameter in 'to_csv' methods,open,nugend,2019-07-10 21:03:53+00:00,8,3
+27329,BUG?: namedtuples fields not checked on DataFrame constructor,open,jorisvandenbossche,2019-07-10 21:36:47+00:00,2,2
+27407,ENH: Allow index names to be included in itertuples() result,open,Dr-Irv,2019-07-15 22:29:25+00:00,7,1
+27442,Give pandas.core.groupby.generic.DataFrameGroupBy __str__/_repr_pretty_/__repr__ methods,open,Strilanc,2019-07-17 23:13:12+00:00,5,3
+27483,"Add a ""Best Practices"" document",open,TomAugspurger,2019-07-19 19:53:15+00:00,5,1
+27514,Make documentation runnable on binder,open,TomAugspurger,2019-07-22 03:05:22+00:00,2,1
+27522,DEPR: pandas/core,open,jreback,2019-07-22 16:13:35+00:00,40,1
+27539,Dataframe construction from numba typed list,open,leohaim,2019-07-23 07:34:01+00:00,4,4
+27652,API: Meta-issue for making consistent API's to refer to column names and index names,open,Dr-Irv,2019-07-30 02:29:40+00:00,11,3
+27760,merge_ordered() should accept left_index and right_index args,open,austin3dickey,2019-08-05 17:41:39+00:00,2,2
+27772,to_excel with MultiIndex adds a blank line,open,stefanopassador,2019-08-06 09:06:37+00:00,35,3
+27799,BUG: pivot_table fails with aggfunc='size' and margins=True,open,kpflugshaupt,2019-08-07 10:10:49+00:00,6,2
+27824,Document DataFrame._constructor_sliced-like property in the public API?,open,TomAugspurger,2019-08-08 18:18:38+00:00,3,2
+27881,timedelta is considered as np.number?,open,charlesdong1991,2019-08-12 20:24:27+00:00,2,2
+27931,xtick label have wrong position.,open,chdwql,2019-08-15 13:14:55+00:00,3,2
+27995,Infer ExtensionDtype based on object,open,andrewgsavage,2019-08-18 13:54:00+00:00,3,4
+28021,Create correct xlim for ts plot and update datetimelike tests,open,charlesdong1991,2019-08-19 21:25:11+00:00,7,2
+28038,DOC: Remove docs code header and use explicit imports in the user guide,open,datapythonista,2019-08-20 15:41:15+00:00,22,2
+28095,ROADMAP: Consistent missing value handling with new NA scalar,open,jorisvandenbossche,2019-08-22 16:10:31+00:00,65,4
+28105,Series binary operator behavior depends on the count of each value in the index,open,kylrth,2019-08-22 21:34:01+00:00,3,2
+28117,Enable pd.options.display.html.table_schema = True By Default,open,playermanny2,2019-08-23 17:17:30+00:00,9,3
+28168,WEB: Home page content for the new website,open,datapythonista,2019-08-27 08:11:58+00:00,15,1
+28180,to_iso methods for DatetimeLikeArray,open,WillAyd,2019-08-27 17:20:38+00:00,2,4
+28220,pd.merge regression when doing a left-join with missing data on the right. Result has a Float64Index,open,dworvos,2019-08-29 14:26:55+00:00,8,2
+28243,BUG: Left join on index and column gives incorrect output,open,dsaxton,2019-08-31 16:14:16+00:00,3,2
+28246,.transform inconsistent / error-prone behavior for list ,open,mglowacki100,2019-09-01 08:51:57+00:00,0,4
+28283,Various methods don't call call __finalize__,open,TomAugspurger,2019-09-04 12:10:47+00:00,65,2
+28311,concat and append ignore level names and order in multi-level index DataFrames,open,jxrossel,2019-09-06 08:37:14+00:00,4,3
+28313,Problem with MultiIndex upsampling / resampling,open,Hvass-Labs,2019-09-06 11:08:45+00:00,11,3
+28487,DataFrame[SparseArray] coerces to dense on sum(axis=1),open,scottgigante,2019-09-17 20:07:23+00:00,7,3
+28572,Groupby behaviour of missing zeros,open,sachinruk,2019-09-23 01:30:15+00:00,9,4
+28657,[Feature Request] Add `nancorr_biweightmidcorr` to `pandas._libs.algos`,open,jolespin,2019-09-27 14:50:29+00:00,3,2
+28704,DataFrame built from ndarray does not preserve `.values.dtype` if there are no columns,open,batterseapower,2019-10-01 07:59:56+00:00,8,3
+29024,"Inconsistent behavior for df.replace() with NaN, NaT and None",open,K3UL,2019-10-16 09:43:53+00:00,20,3
+29025,Incorrect json round-trip with orient='table' when dataframe contains duplicate index values,open,afoda,2019-10-16 11:30:18+00:00,5,3
+29031,set locale to data frame with ambiguous local time leads to ,open,phaabe,2019-10-16 16:06:14+00:00,3,3
+29111,API: Remove nan-likes from MultiIndex levels,open,topper-123,2019-10-20 09:54:58+00:00,10,2
+29138,Pandas.DataFrame.to_sql() Default Insert Behavior Assumes Table Creation,open,JordanPavlic,2019-10-21 19:18:27+00:00,6,3
+29145,set_axis with callable,open,markxwang,2019-10-22 08:58:49+00:00,9,4
+29268,Named aggregations with multiple columns,open,erfannariman,2019-10-29 15:01:42+00:00,15,3
+29382,resample using for subsample will regards NaN as zeros with sum,open,veager,2019-11-03 12:53:41+00:00,3,2
+29487,BUG in handling of sum/mean of mixed type series,open,deronnek,2019-11-08 16:43:08+00:00,11,3
+29541,pd.Dataframe.from_dict does not create MultiIndex from tuple keys,open,rubenvereecken,2019-11-11 12:01:57+00:00,1,3
+29568,DataFrame rename_axis ，how can Set the name of the axis for the index or columns by level position,open,CrystalWindSnake,2019-11-12 09:04:37+00:00,2,3
+29576,startingMonth ignored on non-unitary Quarter periods,open,aulemahal,2019-11-12 19:20:43+00:00,11,4
+29668,"parameter ""na_values"" in read_excel() not effective when reading #DIV/0!",open,scienceunivers,2019-11-17 08:58:17+00:00,0,2
+29710,DEPR: Deprecate `.str` accessor on object-dtype.,open,TomAugspurger,2019-11-19 14:48:19+00:00,9,3
+29719,Misaligned X axis when plotting datetime with same frequency but different step base,open,HenrikSpa,2019-11-19 20:30:40+00:00,0,2
+29771,Same parameter name for specifying column names in pd.read_csv and pd.DataFrame,open,regstrtn,2019-11-21 12:29:59+00:00,11,3
+29834,pivot_table with MultiIndex and margin=True fails with ValueError,open,kurtforrester,2019-11-25 14:38:06+00:00,0,3
+29919,Dataframe.aggregate does not work with MultiIndex columns,open,sque,2019-11-28 19:08:22+00:00,3,4
+29928,Using to_json/read_json with orient='table' on a DataFrame with a single level MultiIndex does not work,open,larrymouse,2019-11-29 17:36:52+00:00,4,3
+29974,pandas.read_sql() fails when the select is not the sole part of the query,open,djrscally,2019-12-02 16:57:03+00:00,4,2
+30045,Thousands separator for to_csv,open,ghisvail,2019-12-04 13:20:44+00:00,9,3
+30057,Resampling on index and column after groupby give different results,open,danguetta,2019-12-04 17:58:35+00:00,1,3
+30188,Maybe buggy nullable integer floor division by 0,open,TomAugspurger,2019-12-10 21:13:48+00:00,23,4
+30207,pd.read_sql timestamptz converted to object dtype,open,ThibTrip,2019-12-11 12:08:13+00:00,5,3
+30275,Very frustrating not to be able to apply per-column date formats exporting to Excel,open,stevecj,2019-12-14 10:25:53+00:00,9,2
+30351,Pivot Table Margins aren't correctly showing NaN values despite dummy variables,open,pshMsGsAZL2n07ohWBCAGX9cC,2019-12-19 17:26:29+00:00,8,2
+30435,ENH/PERF: allow mask to be optional in our masked ExtensionArrays,open,jorisvandenbossche,2019-12-23 18:33:53+00:00,3,5
+30439,DataFrame.loc multiple columns replace ,open,fansichao,2019-12-24 01:29:46+00:00,15,3
+30517,DataFrame.set_index() may not preserve dtype,open,Dr-Irv,2019-12-27 20:27:15+00:00,15,3
+30559,BUG: Support win_type parameter with groupby.rolling,open,ghost,2019-12-30 14:53:57+00:00,9,3
+30741,Suggestion: remove tests from the distribution,open,vfilimonov,2020-01-06 15:25:40+00:00,33,2
+30750,NA is not included in MultiIndex.levels if we construct MI with nan,open,charlesdong1991,2020-01-06 18:30:30+00:00,9,4
+30846,Cannot `remove_unused_categories` for CategoricalIndex in a MultiIndex,open,fujiisoup,2020-01-09 11:26:55+00:00,6,3
+30848,"Series/DataFrame.rename(<mapper>, level=None) doesn't work in non-ambiguous case",open,simonjayhawkins,2020-01-09 14:55:58+00:00,6,3
+30866,set_index with multiindex silently converts None to NaN,open,selik,2020-01-09 21:10:32+00:00,2,3
+30944,BUG: pd.NA is not compatible with searchsorted,open,jschendel,2020-01-12 18:12:25+00:00,10,4
+30965,DataFrame.set_index when setting a duplicate name now raises,open,TomAugspurger,2020-01-13 13:58:13+00:00,1,3
+31007,as_index = False not working for applying groupby rolling agg to DataFrame,open,hsorsky,2020-01-14 15:51:18+00:00,6,3
+31063,DataFrame.GroupBy.apply has unexpected returns in some cases,open,xin-jin,2020-01-16 04:04:48+00:00,6,3
+31178,ewm NaN handling is wrong : simple example,open,ghost,2020-01-21 16:56:40+00:00,19,3
+31293,ENH: investigate using a bitarray as the mask in the nullable/masked ExtensionArrays,open,jorisvandenbossche,2020-01-24 19:35:20+00:00,4,5
+31586,pd.cut returning incorrect output in some cases,open,dsaxton,2020-02-02 21:05:06+00:00,1,2
+31646,IntervalArray equality with wrong length Iterable raises TypeError,open,simonjayhawkins,2020-02-04 09:30:09+00:00,3,6
+31744,Wrong char in Polish datetime month_name function,open,CezaryPukownik,2020-02-06 12:17:32+00:00,4,3
+31801,to_json index with Null Value Broken in 1.0,open,WillAyd,2020-02-08 00:36:42+00:00,6,3
+31805,"df.loc[0] = row, datatype changes",open,kashiwachen,2020-02-08 09:28:34+00:00,8,5
+31843,Doesn't seem possible to assign to .loc when used with IndexSlice,open,akdor1154,2020-02-10 06:29:10+00:00,0,3
+31845,ENH: Add engine keyword argument to groupby.apply to leverage Numba,open,mroeschke,2020-02-10 07:35:19+00:00,2,4
+31874,Align should consider the dtype when creating new columns,open,TomAugspurger,2020-02-11 13:39:11+00:00,4,4
+31908,pd.read_excel() ignores converter functions over na_filter argument,open,theSuiGenerisAakash,2020-02-12 03:02:22+00:00,0,2
+31917,`to_json` of Series with period dtype results in AttributeError,open,gerrymanoim,2020-02-12 10:20:28+00:00,8,3
+31948,BUG: wrong errors when indexing with list that includes pd.NA,open,jorisvandenbossche,2020-02-13 08:39:30+00:00,2,4
+31951,merge coerces to left dtype even with how='right',open,MarcoGorelli,2020-02-13 14:25:46+00:00,5,3
+31976,wide_to_long with NaNs in i argument,open,MalteMax,2020-02-14 15:49:45+00:00,1,3
+31990,How should isin behave with pd.NA?,open,dsaxton,2020-02-15 05:50:08+00:00,4,3
+32037,JSON table orient not roundtripping extension types,open,navado,2020-02-16 07:43:55+00:00,23,3
+32067,"a.merge(b, left_on='name', right_index=True) merges on index whereas a.merge(b, on='name') where name is the index of b merges on column",open,arobrien,2020-02-17 23:50:58+00:00,4,2
+32106,"df.plot.area() Stacked area graph shows glitch ""lines"" at limit between colors ",open,leogermond,2020-02-19 14:31:10+00:00,0,2
+32127,qcut not respecting precision values,open,m-dz,2020-02-20 15:10:56+00:00,4,2
+32234,"Using scipy's entropy function with ""string"" dtype",open,SylvainLan,2020-02-25 08:01:03+00:00,3,5
+32265,API: distinguish NA vs NaN in floating dtypes,open,jorisvandenbossche,2020-02-26 10:15:24+00:00,124,5
+32293,ENH: implement SeriesGroupBy.corrwith,open,fujiaxiang,2020-02-27 13:00:32+00:00,3,3
+32296,"[FR] Add keyword or option to print column names at bottom of output, not just top.",open,mankoff,2020-02-27 16:07:45+00:00,3,3
+32306,Joining on a nullable column,open,dsaxton,2020-02-27 18:46:41+00:00,17,3
+32307,"WEB: Multiple ""Getting Started"" on pandas.io leads to different links",open,mroeschke,2020-02-27 19:06:20+00:00,28,1
+32569,"Arithmetic doesn't broadcast when MultiIndex has the same data, different names",open,gedkins,2020-03-09 23:37:24+00:00,2,3
+32860,_metadata items of subclassed pd.Series are not propagated into corresponding SubclassedDataFrame,open,johannes-mueller,2020-03-20 11:51:21+00:00,9,3
+32931,pd.NA in object dtype,open,simonjayhawkins,2020-03-23 15:23:14+00:00,4,4
+32933,pandas to_sql(if_exists='replace') should not commit after the drop query,open,ma7555,2020-03-23 16:24:55+00:00,2,3
+33001,Idea: Make pd.Index.values not writable,open,ivirshup,2020-03-25 07:38:07+00:00,14,4
+33014,to_json should make separators configurable (similar to json.dump),open,bersbersbers,2020-03-25 13:16:32+00:00,9,2
+33059,Series Group-by Boxplot has Overlaid Plots,open,agkphysics,2020-03-27 03:58:30+00:00,0,2
+33153,API: require scalar result from the scalar .at indexer,open,jorisvandenbossche,2020-03-30 19:21:42+00:00,22,3
+33171,Resampling consistency issue/question,open,MMCMA,2020-03-31 09:21:16+00:00,0,3
+33232,merge() outer with left_on column and right_index=True produces unexpected results ,open,cwkwong,2020-04-02 03:54:22+00:00,4,3
+33245,API: should unordered categoricals sort by codes or by categories? (sort vs rank inconsistency),open,jbrockmendel,2020-04-02 18:16:10+00:00,10,2
+33338,DOC/API: Discussion on whether __finalize__ is public,open,TomAugspurger,2020-04-06 19:53:42+00:00,2,4
+33369,BUG: Adding `label` argument to `plot()` removes error bars,open,ftilde,2020-04-07 14:58:49+00:00,5,3
+33466,BUG: margin=True is affected by NaN in other columns in pivot_table,open,nikhilpatwardhan,2020-04-10 19:53:26+00:00,2,3
+33492,BUG: apply for series of numpy arrays falis with np functions,open,Aroksak,2020-04-12 12:01:30+00:00,2,3
+33647,ENH: Add level to asfreq for MultiIndex,open,MaxPowerWasTaken,2020-04-19 03:14:49+00:00,3,3
+33662,BUG: mix of int and pd.NA defaults to object dtype,open,eddy-geek,2020-04-19 22:21:02+00:00,3,7
+33702,ENH: Allow selection of reference values in get_dummies,open,telferm57,2020-04-21 15:19:46+00:00,6,1
+33707,plot.pie() autopct shows 0.00 for 0/None data,open,filipopo,2020-04-21 19:32:24+00:00,2,3
+33786,BUG: DataFrame with index having tzlocal() timezone could not be saved to parquet,open,vfilimonov,2020-04-25 11:27:57+00:00,3,5
+33825,BUG: ExtensionArray TestMethods.test_where_series (override is_scalar),open,andrewgsavage,2020-04-27 17:30:19+00:00,4,2
+33912,BUG: cut() precision at the left end does not appear as specified (3 digits by default),open,nnworkspace,2020-05-01 09:14:16+00:00,13,2
+33940,API: how strict should the equals() method be?,open,jorisvandenbossche,2020-05-02 08:36:29+00:00,14,3
+34047,"BUG: cummin, max, sum not valid when used with agg + NaN not skipped.",open,yohplala,2020-05-07 13:44:07+00:00,3,3
+34204,BUG: stacked histogram on datetimes,open,c-foschi,2020-05-16 01:25:47+00:00,8,2
+34254,ENH: Is possible use rename for flatten MultiIndex?,open,jesrael,2020-05-19 13:40:00+00:00,2,2
+34257,ENH: DataFrame.replace does not work with dictionary subclasses,open,timgeb,2020-05-19 15:08:56+00:00,8,3
+34292,BUG: left join between df with a single index and df with a multiindex produces an inner join,open,CuylenE,2020-05-21 15:02:28+00:00,0,3
+34313,DEPR: pd.lreshape,open,simonjayhawkins,2020-05-22 14:12:43+00:00,2,3
+34328,ENH: Don't omit columns with categorical data in df.hist() ,open,sorenwacker,2020-05-23 01:19:42+00:00,4,2
+34351,BUG: set Index parameter to False in Index.to_series doesn't work as expected,open,farhanreynaldo,2020-05-24 10:40:34+00:00,3,4
+34357,"BUG: merge drops index components sometimes, when join is empty",open,phofl,2020-05-24 22:06:32+00:00,4,3
+34365,ENH: Make DataFrame.insert more flexible,open,topper-123,2020-05-25 14:09:51+00:00,6,2
+34412,DOC:/USAGE: Resulting Index when merging over indices,open,phofl,2020-05-27 17:38:44+00:00,3,3
+34459,API: expected result of concat of SparseArray with Categorical?,open,jorisvandenbossche,2020-05-29 12:34:39+00:00,1,5
+34465,BUG: unexpected behavior of json_normalize meta arg,open,evan-anderson-ts,2020-05-29 21:23:38+00:00,6,2
+34466,BUG: Rolling count aggregation produces unexpected results,open,brandon-b-miller,2020-05-29 21:49:32+00:00,14,2
+34543,ENH: Allow join based on conditional statement,open,wpdonders,2020-06-03 09:34:03+00:00,9,2
+34642,ENH: Support rolling over one level of a MultiIndex,open,miccoli,2020-06-08 12:23:27+00:00,13,2
+34644,ENH: Support for list of intervals / IntervalArray in to_parquet,open,Hoeze,2020-06-08 14:07:09+00:00,0,3
+34710,ENH: Writing a DataFrame to Excel with `XlsxWriter` in constant_memory mode requires row-by-row writes,open,idantene,2020-06-11 09:54:33+00:00,6,3
+34825,"BUG: pd.concat(..., copy=False) still causes copy on block consolidation.",open,DamianBarabonkovQC,2020-06-16 14:54:27+00:00,1,2
+34921,BUG: `read_excel` function auto-fills `NaN` values in index-columns with recent not-NaN values in the column,open,subhrm,2020-06-21 14:53:33+00:00,4,2
+34923,Infer dtype when using `df.explode()`ENH:,open,hamzahiqb,2020-06-21 18:40:01+00:00,6,4
+34959,BUG: DataFrame construction from EA scalar gives object dtype,open,justinessert,2020-06-23 18:29:28+00:00,1,3
+34977,ERR: Can't initialise DataFrame using empty Series and empty columns,open,MarcoGorelli,2020-06-24 20:29:29+00:00,1,3
+34988,BUG: Lost precision of NUMBER in read_sql_table().,open,andrewkisel,2020-06-25 12:00:42+00:00,4,2
+35006,BUG: Different behavior when set a list(scalar) to entire column and to some (filtered) rows,open,Zoynels,2020-06-26 07:05:20+00:00,3,3
+35126,BUG: unexpected cut() results,open,oleksiyskononenko,2020-07-04 22:42:41+00:00,8,3
+35240,BUG: concat along the index (axis=0) of two dataframes with duplicate column name fails,open,ghost,2020-07-11 22:30:50+00:00,13,2
+35275,BUG: agg on groups with different sizes fails with out of bounds IndexError,open,valkum,2020-07-14 14:12:20+00:00,14,4
+35278,BUG: values-dependent reindex behavior in Groupby.apply,open,TomAugspurger,2020-07-14 21:01:29+00:00,0,3
+35321,BUG: clip does not accept numpy's arguments,open,vfilimonov,2020-07-17 10:19:37+00:00,8,3
+35346,ENH: `.to_timedelta` method for `PeriodIndex` and `Period` objects ,open,rwijtvliet,2020-07-19 21:11:18+00:00,3,2
+35415,QST: Subclassing and concat,open,EmilianoJordan,2020-07-26 18:04:17+00:00,4,3
+35482,ENH: add tseries.offsets prefix_mapping to public API,open,machow,2020-07-30 20:19:32+00:00,2,2
+35518,BUG: Pandas 1.0.5 → 1.1.0 behavior change on DataFrame.apply() where func returns tuple,open,dechamps,2020-08-02 13:04:16+00:00,10,4
+35551,ENH: Preserve Index in Pandas Groupby Rolling on Datetime ,open,nrcjea001,2020-08-04 17:37:24+00:00,4,2
+35573,BUG: pd.read_sql_query with chunksize = 0 should be treated like chunksize = None and it should return a DataFrame,open,paolobellomo,2020-08-05 17:42:06+00:00,3,2
+35627,ENH: change to_sql default from Text to UnicodeText,open,gordthompson,2020-08-08 13:43:57+00:00,3,2
+35689,ENH: Support PostgreSQL server-side cursors to prevent memory hog on large datasets,open,cloud-rocket,2020-08-12 15:11:27+00:00,3,2
+35694,Converting DataFrame with nullable types to DataFrame with non-nullable types?,open,shwina,2020-08-12 19:24:57+00:00,6,3
+35713,BUG: read_csv converts quoted strings to floats with quoting=csv.QUOTE_NONNUMERIC,open,bonsairobo,2020-08-14 01:30:04+00:00,6,3
+35725,ENH: groupby(...).agg should only accept reducers,open,rhshadrach,2020-08-14 16:13:58+00:00,7,5
+35816,BUG: read_excel doesn't honor dtype for index,open,akaihola,2020-08-20 04:22:42+00:00,8,4
+35908,ENH: Arithmetic with Timestamp-based intervals,open,gerritholl,2020-08-26 15:05:29+00:00,7,4
+36036,BUG: The exception is arisen when `apply` takes functions with equal names,open,YarShev,2020-09-01 14:09:34+00:00,6,2
+36060,BUG: MultiIndex with nan values obtained by `groupby` behaves different to MultiIndex.from_tuples(),open,ssche,2020-09-02 03:04:49+00:00,4,3
+36124,ENH: Display IntEnums by name rather then value,open,dzimmanck,2020-09-04 19:16:21+00:00,17,2
+36257,"BUG: Series.get() does not return default value in case one of slice(n,m) is not found",open,phofl,2020-09-09 21:02:38+00:00,0,2
+36302,BUG: DataFrameGroupBy.__getitem__ should warn on tuple of length 1,open,rhshadrach,2020-09-12 03:29:39+00:00,7,4
+36306,BUG: DataFrameGroupBy.apply with as_index False column name,open,rhshadrach,2020-09-12 13:37:14+00:00,2,3
+36375,BUG: MultiIndex.from_tuples() fails to infer dtype from nan-only values from an index,open,ssche,2020-09-15 04:09:50+00:00,3,3
+36380,ENH: Make non-aggregating methods on groupby groups optionally return groups,open,kaiogu,2020-09-15 08:20:58+00:00,5,2
+36575,BUG: `tz_localize` drops `freq` from `DatetimIndex`,open,giuliobeseghi,2020-09-23 13:34:16+00:00,9,4
+36578,ENH: change display.width to None by default,open,rth,2020-09-23 15:47:56+00:00,3,3
+36592,ENH: replace method for more time-related type,open,GYHHAHA,2020-09-24 02:20:01+00:00,7,3
+36608,ERR: DataFrame.fillna with non-unique mapping,open,dsaxton,2020-09-24 18:48:00+00:00,5,4
+36769,BUG: to_timedelta() won't accept all freq units returned by infer_freq(),open,rmaunder,2020-10-01 09:55:04+00:00,6,3
+36861,ENH: Rolling mode,open,twoertwein,2020-10-04 16:34:56+00:00,7,3
+36941,BUG: series.eq(other) does not equal series == other when the series contain pd.NA,open,connesy,2020-10-07 15:00:35+00:00,8,2
+37083,BUG: Empty object column writes to parquet as INT32 instead of BINARY L:STRING,open,raginjason,2020-10-12 15:57:47+00:00,7,2
+37086,SUMM: Consistent Casting and Length Checks in Ops,open,jbrockmendel,2020-10-12 21:48:51+00:00,0,2
+37099,API: interaction between subclasses (implementing __finalize__) and attrs/flags handling in __finalize__,open,jorisvandenbossche,2020-10-13 14:05:12+00:00,5,3
+37190,weird behaviours with tuples in index,open,johny-b,2020-10-17 12:32:06+00:00,1,3
+37246,"BUG: ValueError: The name None occurs multiple times, use a level number",open,jcunhafonte,2020-10-19 13:55:05+00:00,3,2
+37258,REF: NumericIndex.union determine casting dtype using concat logic,open,jbrockmendel,2020-10-19 17:29:06+00:00,8,6
+37277,"BUG/API: index.array for RangeIndex, MultiIndex",open,jbrockmendel,2020-10-20 15:58:00+00:00,3,3
+37278,"BUG: Undocumented, Inconsistent matplotlib figure usage (Series.hist vs Series.plot.hist)",open,EmperorArthur,2020-10-20 16:23:31+00:00,3,2
+37344,ENH: support different integer types in sql,open,pilotjoe,2020-10-22 18:11:29+00:00,1,2
+37516,API: alignment behaviour of Series as assignment value in indexing,open,jorisvandenbossche,2020-10-30 09:34:18+00:00,2,4
+37533,ENH: Set index to Series.name returned from DataFrame.apply's callback,open,mcpiroman,2020-10-31 10:49:09+00:00,2,2
+37592,ENH: pandas.Timestamp.round infer correct timezone around DST,open,constantinevitt,2020-11-02 16:05:49+00:00,11,3
+37626,BUG: Collection of inconsistencies in .astype conversions,open,mlondschien,2020-11-04 10:38:56+00:00,5,4
+37645,ENH: date_format and datetime_format for writing to ODS,open,quazgar,2020-11-05 12:26:08+00:00,0,3
+37785,ENH: date_format or date_unit in to_dict,open,achapkowski,2020-11-12 11:56:45+00:00,2,1
+37927,"QST: Does pandas merge guarantee that row order is preserved from both tables, even if duplicate keys exist?",open,ben519,2020-11-18 01:35:43+00:00,0,3
+37949,ENH: IntervalIndex as groups in groupby,open,twoertwein,2020-11-19 00:02:13+00:00,12,3
+37956,"ENH: Add argument ""multiprocessing"" to DataFrame.apply() method (any axis)",open,nf78,2020-11-19 11:31:35+00:00,5,5
+37963,"BUG: Some string methods treat ""."" as regex, others don't",open,giangiacomosanna,2020-11-19 23:31:38+00:00,5,3
+38039,Is possible pass `Series` to `groupby.head` ?,open,jesrael,2020-11-24 14:59:50+00:00,1,3
+38240,BUG: find_common_type incorrect for Categorical with NaNs,open,jbrockmendel,2020-12-02 17:44:13+00:00,7,6
+38256,"BUG: pandas to_json with orient ""table"" returns wrong schema & data string",open,tgrandje,2020-12-03 08:06:11+00:00,8,2
+38364,BUG: weird tick spacing when plotting with time (instead of datetime) on x-axis,open,rwijtvliet,2020-12-08 15:52:14+00:00,0,2
+38463,BUG: resample apply is actually aggregate,open,endremborza,2020-12-14 13:43:54+00:00,10,4
+38691,BUG: Pandas pivot_table fails with columns and margin,open,davidmakovoz,2020-12-25 03:30:32+00:00,5,2
+38751,BUG: FloatingArray constructor with input of all missing values: np.nan vs. pd.NA,open,arw2019,2020-12-28 17:13:07+00:00,3,6
+38872,Pyarrow CSV Reader Integration Tracker,open,lithomas1,2021-01-01 03:14:25+00:00,5,4
+38885,BUG: DatetimeIndex.to_period().to_timestamp() forgets freq value,open,aiwalter,2021-01-01 22:12:36+00:00,9,5
+38937,ENH: pd.read_excel with table parameter,open,samukweku,2021-01-04 04:22:24+00:00,20,3
+39005,BUG: thousands separator in read_html alters data even though converter is set for a specific column,open,GGegenhuber,2021-01-06 17:33:11+00:00,1,2
+39063,ENH: rolling for periodic data,open,McToel,2021-01-09 16:48:26+00:00,8,2
+39103,BUG: GroupBy dictionary aggregation raises ValueError when 'as_index=False',open,dchigarev,2021-01-11 13:06:46+00:00,5,3
+39135,ENH: Add support for `date_unit` to be specified per column in `to_json`,open,galipremsagar,2021-01-12 22:14:27+00:00,2,2
+39166,BUG: .apply with collections,open,svjack,2021-01-14 07:48:34+00:00,3,3
+39192,QST: DataFrame.join on key columns,open,xinrong-meng,2021-01-15 19:30:09+00:00,7,2
+39209,API: Should apply be smart?,open,rhshadrach,2021-01-16 14:53:09+00:00,10,3
+39275,ENH: apply np.ufunc.accumulate along the columns/blocks (to preserve dtypes),open,jorisvandenbossche,2021-01-19 17:59:42+00:00,6,2
+39305,BUG: DataFrame.plot(subplots=True) results in extra ticks,open,kylekeppler,2021-01-20 22:06:00+00:00,4,2
+39335,BUG: pd.get_dummies() returns copy of DataFrame for DataFrame with single integer dtype column,open,simonjayhawkins,2021-01-22 12:43:42+00:00,0,1
+39340,BUG: pandas.DataFrame.update with subset of MultiIndex fails without exception,open,benjaminvatterj,2021-01-22 17:14:42+00:00,4,4
+39345,REF: consolidate in CSV parser module,open,arw2019,2021-01-23 06:05:47+00:00,3,2
+39424,BUG: indexing with missing labels deprecation not applied to MultiIndex,open,attack68,2021-01-26 21:33:54+00:00,26,5
+39435,ENH: support reading from several files for read_* functions,open,anmyachev,2021-01-27 11:50:26+00:00,1,3
+39499,BUG: use of partition_cols raises incompatibility between fastparquet & pyarrow,open,yohplala,2021-01-31 13:03:40+00:00,2,2
+39522,BUG: Wrong legend when combining multiple plots on the same axes,open,david-zwicker,2021-02-01 08:22:52+00:00,6,2
+39566,BUG: Never end up with numpy string dtypes,open,phofl,2021-02-02 21:20:26+00:00,6,5
+39610,BUG: Grouping by frequency doesn't preserve order within each group,open,franciscorubin,2021-02-05 09:58:50+00:00,0,3
+39691,There seems to be a difference between .agg and .groupby.agg,open,MarcelBeining,2021-02-09 08:59:44+00:00,1,2
+39705,BUG: IndexError when plotting empty dataframe subset with DatetimeIndex on an existing axis,open,matthme,2021-02-09 19:20:55+00:00,1,2
+39776,API: ExtensionArray interface method to create an empty / all-NA array for a given dtype,open,jorisvandenbossche,2021-02-12 13:20:57+00:00,5,4
+39791,"datetime, timedelta, nanoseconds, missing zero padding on the right when nanoseconds are zero",open,ghost,2021-02-13 10:44:09+00:00,7,3
+39813,ENH: Using pyright to analyze missing type declarations,open,Dr-Irv,2021-02-14 23:00:29+00:00,8,3
+39915,ENH: `df.explode` should turn empty lists into *no* rows rather than a NaN row,open,rben01,2021-02-19 18:04:54+00:00,7,4
+39967,ENH: Improve assertion message for `assert_frame_equal`,open,mansenfranzen,2021-02-22 11:08:31+00:00,10,3
+40021,TST: find solution for extension/tests_numpy.py (PandasArray base extension tests),open,jorisvandenbossche,2021-02-24 15:55:33+00:00,1,3
+40049,BUG: read_csv accepts bad lines when option usecols is used,open,lodo1995,2021-02-25 14:25:06+00:00,4,3
+40057,ENH: Group names in a groupby should be `namedtuple` instead of `tuple`,open,rben01,2021-02-25 20:00:47+00:00,4,3
+40112,API: Signature of UDF methods,open,rhshadrach,2021-02-27 17:09:39+00:00,6,5
+40226,DEPR: restrict downstream usage of core.internals,open,jbrockmendel,2021-03-04 17:51:38+00:00,10,3
+40245,ENH: consistency of input args for boundaries,open,attack68,2021-03-05 08:28:22+00:00,18,3
+40289,BUG: Inconsistent behaviour between excel engines when writing multiple times using the same ExcelWriter,open,mirober,2021-03-07 19:41:57+00:00,1,2
+40322,ENH: Method for selecting columns from DataFrameGroupBy (and maybe DataFrame),open,mwaskom,2021-03-09 13:13:53+00:00,33,4
+40336,BUG: date_range fails when crossing DST boundary,open,teddyward,2021-03-09 20:48:39+00:00,1,2
+40357,BUG: KeyError from unexpected DatetimeIndex partial str indexing,open,Alpima-Quant,2021-03-10 19:49:16+00:00,4,3
+40427,"""drop"" fails by default when label to drop is not in the index, but ""rename"" silently passes by. Wouldn't it make sense to synchronize?",open,gykovacs,2021-03-14 11:14:17+00:00,2,5
+40429,DataFrame.from_records fails when the argument is Series with non-default index,open,bgbg,2021-03-14 11:42:24+00:00,6,3
+40461,BUG: inconsistency in division for scalar Offset vs series/array of Offsets,open,jorisvandenbossche,2021-03-16 08:44:52+00:00,2,3
+40498,BUG: Series.fillna is altering None values of unspecified columns,open,RSchweiger,2021-03-18 14:50:41+00:00,6,3
+40517,BUG: NonExistentTimeError when resampling series localized to 'America/Santiago',open,giuliobeseghi,2021-03-19 11:21:44+00:00,15,4
+40647,"ENH:  df.to_sql lacks a parameter if_not_exist with options [create, fail]",open,olippuner,2021-03-26 11:14:24+00:00,5,3
+40674,BUG: pd.read_json sets wrong value for numeric column names ,open,ChiQiao,2021-03-29 04:32:52+00:00,5,2
+40695,BUG: wrong output index mapping of results when groupby both scan and reduction aggregation are passed,open,karthikeyann,2021-03-30 20:36:06+00:00,6,4
+40781,BUG: xlim and ylim not restricting plot area,open,regmibijay,2021-04-05 09:16:48+00:00,5,3
+40800,BUG: StringArray __array_ufunc__ validation of result should not require strings,open,johnflavin,2021-04-06 12:34:27+00:00,10,4
+40846,BUG: setitem/getitem inconsistency with dict_values,open,NicMan30,2021-04-09 10:19:36+00:00,4,2
+40847,ENH: Memory usage of read_sql could be significantly reduced to ~25% of current memory usage,open,itamarst,2021-04-09 12:19:27+00:00,0,2
+40849,pandas concat does not match index names when concatenating two dataframes with a multiindex,open,ikfdarba,2021-04-09 15:17:09+00:00,6,3
+40956,ENH: parallelize DataFrame.corr,open,Vysybyl,2021-04-14 22:47:18+00:00,7,5
+41023,BUG: Serializing sparse dataframe 15x slower than converting to dense version + serializing the dense version,open,melkonyan,2021-04-18 18:14:48+00:00,4,3
+41072,BUG: able to create nonexistent Timestamp,open,AlexKirko,2021-04-21 08:46:45+00:00,9,2
+41079,"BUG: Errors caused by DataFrame.all(..., skipna=False, ...) in rows without na values.",open,carsten0202,2021-04-21 13:46:03+00:00,5,3
+41112,Higher Order Methods API,open,rhshadrach,2021-04-23 02:58:51+00:00,5,3
+41238,BUG: Frozensets are not supported as indices.,open,pezize,2021-04-30 15:37:33+00:00,0,3
+41318,BUG: sort_values with ascending=None and key!=None raises exception,open,gshimansky,2021-05-04 19:35:22+00:00,4,4
+41335,ENH: Give DataFrame.to_sql() the option to create temporary tables.,open,sfadhley-hplp,2021-05-05 16:54:43+00:00,5,2
+41432,ENH: always register our Arrow extension types on pandas import,open,jorisvandenbossche,2021-05-12 08:52:23+00:00,6,2
+41543,BUG: The frequency of a DatetimeIndex is lost when using to_parquet with pyarrow,open,TanguyLe,2021-05-18 15:31:56+00:00,1,4
+41572,"BUG: when attrs lost on original dataframe, copy loses the attrs as well",open,snowman2,2021-05-19 17:08:09+00:00,1,2
+41693,REF: `DataFrame.to_html` should call `Styler.to_html`,open,attack68,2021-05-27 18:41:45+00:00,6,5
+41757,"BUG: `to_dict(orient=""dict"")` not returning list of values when the index is non-unique",open,adhadse,2021-06-01 10:35:43+00:00,2,2
+41764,BUG: Addition operation between NaN and list returns NaN,open,aj125,2021-06-01 14:28:42+00:00,1,6
+41807,"TYP: Numpy compatibility of definition of ""array like""",open,Dr-Irv,2021-06-03 21:52:58+00:00,18,2
+41843,BUG: `tseries.offsets.MonthEnd` is leaving out full 24h of period,open,avibrazil,2021-06-06 22:58:01+00:00,3,3
+41848,ENH: Specify how pandas infers dtype on objects,open,mocquin,2021-06-07 06:18:40+00:00,3,4
+41856,"API: astype(""string"") behavior",open,simonjayhawkins,2021-06-07 17:54:45+00:00,0,4
+41865,Timezone specification like +HHMM without colon gives incorrect minutes,open,huonw,2021-06-08 03:22:56+00:00,7,2
+41973,BUG: numpy.char funcs error with string array citing non-string array.,open,attack68,2021-06-12 20:54:05+00:00,0,4
+42001,"BUG: `DataFrame.apply` forces consistent dtypes with `result_type=""broadcast""` ",open,attack68,2021-06-14 13:58:52+00:00,1,2
+42005,BUG: `DataFrame.apply` labelling index and columns asymmetrically if axis=0/1.,open,attack68,2021-06-14 17:13:30+00:00,0,2
+42054,ENH: Implement skiptrailingspace parameter for the read_table function,open,owenlamont,2021-06-16 13:43:33+00:00,7,4
+42056,BUG: pd.Series.argsort misaligned index,open,cericson,2021-06-16 19:00:59+00:00,4,2
+42272,BUG: false negatives for multiindex joins validation,open,cf-vrgl,2021-06-28 01:52:01+00:00,3,3
+42291,ENH: DataFrame.interpolate limit to support all-or-none filling,open,aaronsl-hku,2021-06-29 02:40:56+00:00,2,3
+42311,ENH: `json_normalize` flatten lists as well,open,cosama,2021-06-29 18:19:31+00:00,1,3
+42399,BUG: setting start argument in offsets.BusinessHour produces wrong start time for each second day.,open,erfannariman,2021-07-06 10:46:17+00:00,3,2
+42408,BUG: to_sql() method inserts NULL for NaN which bypasses DEFAULT behaviour of database,open,robinstauntoncollins,2021-07-06 15:42:48+00:00,2,3
+42421,ENH: pd.date_range for 9am each day between two pd.Timestamp objects,open,cjw296,2021-07-07 07:32:47+00:00,4,3
+42549,BUG: list-like objects are broadcast to each row (1.3 regression),open,erik-hasse,2021-07-15 14:47:32+00:00,20,2
+42585,BUG: interpolate method with 'index' and 'slinear' methods give inconsistent results when there are duplicates in x-axis,open,scd75,2021-07-17 14:36:12+00:00,5,2
+42603,BUG: Pandas loc can result in ambiguous result not caught by an exception,open,komodovaran,2021-07-19 07:11:27+00:00,3,3
+42749,BUG: groupby.apply result doesn't have consistent shape for single vs multiple group cases,open,oldrichsmejkal,2021-07-27 14:37:54+00:00,4,3
+42784,ENH: Support Left Semi Joins,open,ChrisJar,2021-07-28 19:59:06+00:00,10,2
+42862,BUG: negating pd.Na and `None`,open,attack68,2021-08-03 08:26:24+00:00,8,3
+42872,ENH: Support DataFrame.searchsorted,open,ChrisJar,2021-08-03 18:03:17+00:00,4,4
+42970,pandas.DataFrame.filter does not work with regex on a multi-index dataframe,open,sergiykhan,2021-08-10 16:48:47+00:00,8,3
+42971,BUG: Different initialization methods lead to different dtypes (DataFrame),open,RileyLazarou,2021-08-10 16:56:40+00:00,14,7
+42980,BUG: GroupBy.__iter__ doesn't work for dict initialization,open,truhanen,2021-08-11 07:57:18+00:00,4,2
+43008,BUG: `equals` method failed for nested `Series`/`DataFrame`,open,ChiQiao,2021-08-13 00:34:09+00:00,4,3
+43031,ENH: IntervalArray/IntervalIndex Range Joins,open,sterlinm,2021-08-14 01:43:48+00:00,5,5
+43109,BUG: cannot stack MultiIndex that contains duplicates,open,batterseapower,2021-08-19 15:58:35+00:00,2,3
+43194,Ambiguous behaviour when index is bool type?,open,MacroBull,2021-08-24 05:51:51+00:00,6,2
+43280,BUG: `pd.to_numeric` has an inconsistent behavior for `datetime` objects,open,hec10r,2021-08-29 01:18:43+00:00,18,3
+43337,BUG: transpose unnecessarily returning object,open,rhshadrach,2021-08-31 21:54:55+00:00,1,2
+43362,ENH: allow schema to be a dict in to_parquet,open,raybellwaves,2021-09-02 16:30:49+00:00,2,2
+43405,BUG/API: Inconsistent index result for groupby().rolling(on=...) between Series and DataFrame,open,mroeschke,2021-09-04 20:17:08+00:00,2,5
+43579,ENH: rolling rank followups,open,gsiano,2021-09-15 03:57:44+00:00,0,4
+43585,BUG: pandas.read_sql missing table schema input,open,vinodMS,2021-09-15 18:15:18+00:00,1,3
+43629,ENH: Arithmetic operations on intervals,open,Hoeze,2021-09-18 02:14:44+00:00,6,4
+43783,DOC: to_sql and extending pandas,open,achapkowski,2021-09-28 14:37:42+00:00,1,4
+43814,Using `.loc` with MultiIndex containing `np.nan` unexpected behavior,open,deponovo,2021-09-30 08:00:06+00:00,15,3
+43979,BUG: Precision loss when casting 19-digit integer to float,open,ch3rn0v,2021-10-11 20:43:28+00:00,4,3
+44009,"BUG: Inconsistency between behavior of cumsum when applied directly, and when applied within groupby.",open,floccinauc,2021-10-13 08:21:59+00:00,1,4
+44054,ENH: also check type of right DataFrame to determine (sub)class of result DataFrame,open,jorisvandenbossche,2021-10-16 16:27:07+00:00,2,3
+44056,BUG: com.maybe_make_list does not resolve correctly for np.array,open,erfannariman,2021-10-16 17:56:55+00:00,2,1
+44077,DOC: Merge/join treats lists/tuples differently than other list-likes,open,rhshadrach,2021-10-18 05:06:16+00:00,3,2
+44090,"BUG: Calling apply on empty DataFrame on axis=""columns"" loops on an empty default Series",open,p-hebert,2021-10-18 18:34:01+00:00,1,3
+44117,ENH: Update Series/DataFrame Constructor args to Enable `dtype` Forced Conversion on Creation,open,adamgranthendry,2021-10-20 17:38:33+00:00,3,3
+44303,ENH: GroupBy.get_group should accept lists with multiple grouping keys,open,gmaratos,2021-11-03 16:14:35+00:00,2,2
+44329,ENH: errors='ignore' should work for record_path for pandas.json_normalize function,open,averhagen,2021-11-05 19:29:47+00:00,6,3
+44336,BUG: inconsistency when transposing empty datetime column,open,CloseChoice,2021-11-06 20:01:26+00:00,1,2
+44380,Is there a bug while slicing in the non monotonic multi indices?,open,AayushSameerShah,2021-11-10 08:33:48+00:00,4,3
+44400,BUG: Resampler agg cannot apply on list of functions,open,Mengda-Li,2021-11-11 23:58:37+00:00,5,3
+44484,API (BUG?): DatetimeArray.astype vs to_numpy behaviour differences,open,jorisvandenbossche,2021-11-16 15:20:32+00:00,1,4
+44490,ENH: Warning with only one column used in `apply` causing performance issues,open,crosspolar,2021-11-16 20:08:31+00:00,2,5
+44517,"BUG: groupby(..., dropna=False).filter() never includes rows with NaNs in the index",open,pganssle,2021-11-18 19:23:08+00:00,10,4
+44689,ENH: pandas.DataFrame.attrs,open,shruti-ramaiya,2021-11-30 11:51:05+00:00,1,3
+44693,BUG: dtypes cast when reading JSON,open,ConstantinoSchillebeeckx,2021-11-30 20:00:00+00:00,5,2
+44785,BUG: Confusing error message when clipping datetimes,open,deaglancrew,2021-12-06 10:42:39+00:00,2,3
+44813,BUG: Unexpected side effects within `agg` function,open,matteosantama,2021-12-08 03:45:44+00:00,2,3
+44845,"BUG: `groupby(...).agg()` with numpy transformations do not raise ""Must produce aggregated value"" ",open,CRiddler,2021-12-10 22:17:39+00:00,1,3
+44861,BUG: groupby.rolling.cov/corr(other) with len(group) != len(other) introduces extra NaN group results,open,mroeschke,2021-12-12 23:52:55+00:00,8,4
+44933,ENH:  Add `dt.components` for datetime64 arrays. Make `dt` more consistent between `datetime` and `timedelta`.,open,randolf-scholz,2021-12-16 21:47:01+00:00,2,3
+44946,"BUG: Even though ``dropna=True``, ``Series.value_counts()`` with arguments ``normalize=True`` and ``bins=Union[int,IntervalIndex]``, it still counts ``pd.NA`` values.",open,jeojr,2021-12-17 19:30:41+00:00,5,3
+44957,BUG: resampling with origin='end_day' raises ValueError: Values falls before first bin,open,mkp-gebensleben,2021-12-18 12:48:07+00:00,6,3
+45034,API: allow casting datetime64 to int64?,open,jorisvandenbossche,2021-12-23 21:23:57+00:00,26,2
+45093,API: require __array__ in EA interface,open,jbrockmendel,2021-12-28 17:36:34+00:00,3,3
+45177,BUG: `DataFrame.to_string()` - customer formatter ***not*** called for all values in column,open,DanielGoldfarb,2022-01-03 19:42:28+00:00,5,4
+45245,"API: Consistency between DataFrame, MultiIndex.to_frame and reset_index",open,johnzangwill,2022-01-07 12:23:23+00:00,1,4
+45259,ENH: Allow `df.to_sql()` to pass dialect kwargs to SQLAlchemy.,open,cansjt,2022-01-08 07:57:28+00:00,0,2
+45320,BUG: Blank axes when mixing pandas- and matplotlib-style plots in matplotlib>=3.4.0,open,kandersolar,2022-01-11 23:56:42+00:00,2,2
+45372,BUG:  Pandas.DataFrame.str.replace function fails silently for mixed data mixing strings and float/int and replaces with NaN,open,JulianKlug,2022-01-14 16:51:08+00:00,4,3
+45418,BUG: Unstable dtype of index resulting from groupby with mapping,open,mwaskom,2022-01-17 13:17:09+00:00,4,3
+45562,BUG: inconsistent upcasting dtypes between diff and shift for int8/int16,open,lukemanley,2022-01-23 01:27:54+00:00,3,2
+45588,"API: use ""safe"" casting by default in astype() / constructors",open,jorisvandenbossche,2022-01-24 12:07:11+00:00,8,4
+45769,BUG: unsuccessful value assignment of data frame with an n*2 list when using pandas loc ,open,jialusui,2022-02-01 22:22:13+00:00,1,4
+45814,BUG: Covariance does not handle ddof argument if data is missing.,open,skirui-source,2022-02-04 02:04:43+00:00,3,4
+45824,BUG: concat doesn't preserve attrs (as alternative for append deprecated in 1.4),open,MarcoGorelli,2022-02-04 16:19:23+00:00,9,4
+45865,BUG: Excel merge cell does not handle empty strings correctly,open,tehunter,2022-02-07 20:46:13+00:00,10,3
+45884,BUG: Modify an existing xlsx file with PANDAS and MIME TYPE ERROR,open,macifTest,2022-02-08 22:21:54+00:00,2,2
+45885,BUG: scatter_matrix not working with subplots,open,ghost,2022-02-09 00:07:37+00:00,2,2
+45929,BUG: pandas.Series.unique() does not return correct unique values on \u string,open,cbhushan,2022-02-10 21:26:51+00:00,5,3
+45959,QST: Why to_json defaults to force_ascii=True,open,albertvillanova,2022-02-12 09:44:05+00:00,2,4
+46147,ENH: Enumeration grouping,open,harahu,2022-02-25 09:17:33+00:00,6,3
+46221,BUG: read_sql with query doesn't get metadata from the database,open,mvashishtha,2022-03-04 01:23:39+00:00,4,2
+46250,ENH:Parameter consistency of groupby method and get_group method,open,franklucky001,2022-03-07 10:15:27+00:00,5,3
+46257,BUG: Small numbers in scientific notation do not show the right significant figures in DataFrame.,open,Vital-Fernandez,2022-03-07 23:32:54+00:00,6,3
+46326,BUG: `isin` propagates nulls for DataFrame but not Series,open,brandon-b-miller,2022-03-11 16:22:26+00:00,2,3
+46336,BUG: dataframe.rename function shows no warning for args,open,Diwakar-Gupta,2022-03-12 03:16:56+00:00,4,3
+46377,BUG: Series.astype is unable to handle NaN,open,ingted,2022-03-15 22:07:13+00:00,11,4
+46392,BUG: Integer column index breaks json roundtrip with orient=table,open,rikardn,2022-03-16 10:11:38+00:00,14,2
+46463,DEPR: deprecate pytz support,open,jbrockmendel,2022-03-21 22:14:12+00:00,5,3
+46486,ENH: Add 'observed' parameter to value_counts,open,vishalsrao,2022-03-23 19:49:07+00:00,3,2
+46509,BUG: Confusing error message when `to_datetime` fails for times,open,hayesall,2022-03-25 18:19:16+00:00,8,3
+46581,BUG: `Series.agg()` with axis=1 inconsistent with `Series.groupby.agg` with axis=1,open,kwhkim,2022-03-31 09:18:02+00:00,1,2
+46616,TYP: how to annotate DataFrame.__getitem__,open,twoertwein,2022-04-02 14:52:26+00:00,7,2
+46627,BUG: Pandas's ujson module incorrectly returns None when it reads NaN.,open,Erotemic,2022-04-03 20:37:34+00:00,2,3
+46657,"ENH: Add duplicate=""ignore"" to pd.cut",open,exandi,2022-04-06 06:54:24+00:00,5,3
+46723,ENH: NaT.timestamp() should return nan and implement Series.dt.timestamp(),open,holymonson,2022-04-09 19:16:17+00:00,2,3
+46744,"ENH: Support using repr() instead of str() to print non-numeric Series elements, especially strings",open,gwerbin,2022-04-11 19:24:49+00:00,8,3
+46864,BUG: duplicated() returns different results on consecutive runs!,open,emsi,2022-04-25 10:47:26+00:00,4,2
+46882,ENH: allow preserving one of the indexes when merging two DataFrames,open,multimeric,2022-04-27 05:32:29+00:00,5,3
+46885,BUG: column labels converted to string in merge,open,ericman93,2022-04-27 20:45:37+00:00,6,2
+46924,ENH: implement `nlargest` and `nsmallest` for DataFrameGroupBy like SeriesGroupBy,open,yoch,2022-05-02 14:26:18+00:00,4,4
+46933,ENH: pandas.DataFrame.to_sql - if_exists replace with cascade option,open,r7butler,2022-05-03 15:24:58+00:00,1,3
+46944,CLN/DOC: _selected_obj vs _obj_with_exclusions,open,jbrockmendel,2022-05-04 23:19:38+00:00,10,2
+46952,ENH: plot.scatter should pass errorbar keyword args,open,selasley,2022-05-06 02:29:31+00:00,0,2
+46961,Subplot date ticks appear unevenly spaced with irregular time series,open,leonard-seydoux,2022-05-07 04:31:17+00:00,0,1
+46974,API: DataFrame setitem: setting columns with a DataFrame RHS doesn't align column names?,open,jorisvandenbossche,2022-05-09 08:06:33+00:00,2,3
+46984,BUG: Style.set_sticky() doesn’t work with dark mode,open,flying-sheep,2022-05-10 11:39:27+00:00,3,3
+47167,BUG: integer overflow in csv_reader ,open,SandroCasagrande,2022-05-30 09:25:12+00:00,4,3
+47194,ENH: set_level_values  for multindex,open,sorenwacker,2022-06-02 01:29:37+00:00,1,2
+47227,API: make 'freq' mean the same thing for PeriodIndex as DTI/TDI,open,jbrockmendel,2022-06-04 16:44:37+00:00,5,3
+47229,BUG: ValueError: Incompatible indexer with DataFrame,open,Ynjxsjmh,2022-06-04 16:51:24+00:00,6,3
+47262,ENH: Series Mapping `na_action=ignore` result is misleading.,open,chapmanderek,2022-06-07 00:41:03+00:00,5,4
+47285,BUG: `pd.DataFrame.from_records()` raises a KeyError if passed a string `index` and an empty iterable,open,ypsah,2022-06-08 12:54:38+00:00,6,2
+47398,"BUG: tz_localize(ambiguous=""infer"") breaks on DST with missing data near DST change.",open,joshdunnlime,2022-06-17 09:34:15+00:00,5,2
+47490,BUG: read_csv handling of bad lines differs depending on first line,open,vnlitvinov,2022-06-23 17:10:06+00:00,5,2
+47554,"BUG: Series with same index values, but in different orders, cannot be compared, but can be added",open,Dr-Irv,2022-06-30 12:07:01+00:00,7,5
+47584,ENH: Add argument to apply `formatters` in `DataFrame.to_string` to the index,open,ntjess,2022-07-02 17:30:55+00:00,6,3
+47622,BUG: `Period` and `period_range` behaviour is inconsistent.,open,jaheba,2022-07-07 09:43:09+00:00,0,2
+47673,API: Inferring dtype from iterables in pandas vs numpy,open,rhshadrach,2022-07-11 20:07:43+00:00,5,3
+47718,API: Consistent handling of duplicate input columns,open,datapythonista,2022-07-14 10:54:45+00:00,15,3
+47791,ENH: support slice(None) in list of labels with multiindexing,open,Ynjxsjmh,2022-07-19 16:14:03+00:00,5,3
+47930,ENH: Add new date_format option to_json matching datetime.isoformat exactly,open,PMLP-novo,2022-08-02 15:36:32+00:00,1,2
+47959,API: Specify the behaviour for operating on empty objects,open,ntachukwu,2022-08-04 07:28:48+00:00,11,4
+47963,BUG: `pd.Grouper` creates empty groups (and in doing so is inconsistent with `groupby`) with `pd.DatetimeIndex`,open,bollard,2022-08-04 11:42:55+00:00,14,4
+47996,"BUG: pd.cut(df, bins=N) current behavior is incorrect, returns float where int is the limit",open,FlorinAndrei,2022-08-06 22:37:07+00:00,5,2
+48000,ENH: improve `Period` parsing,open,joooeey,2022-08-07 13:45:58+00:00,1,2
+48017,DEPR: parse dates with `pyarrow` when `engine='pyarrow'` is specified,open,MarcoGorelli,2022-08-09 19:22:54+00:00,13,4
+48030,ENH: Add rolling.prod(),open,gvfarns,2022-08-10 23:16:40+00:00,6,4
+48186,TYP/DOC: importing from api.py/__init__.py,open,twoertwein,2022-08-20 22:20:32+00:00,0,3
+48188,BUG: Using NamedTuples with `.iloc` fails,open,tomaarsen,2022-08-21 17:14:18+00:00,10,2
+48224,BUG: using at indexer reassign existing field error,open,agodbug,2022-08-24 08:34:04+00:00,3,2
+48287,ENH: Allow to skip series type check in assert_frame_equal,open,abalkin,2022-08-28 09:44:33+00:00,5,3
+48322,ENH: Expose ArrowIntervalType and ArrowPeriodType in the public API,open,mroeschke,2022-08-30 22:42:10+00:00,2,2
+48332,BUG: empty groupby iloc equals empty dataframe but not empty groupby dataframe,open,ntachukwu,2022-08-31 16:00:02+00:00,1,3
+48447,"ENH: Support masked ExtensionTypes when using `engine=""numba""`",open,mroeschke,2022-09-07 19:26:06+00:00,0,3
+48476,BUG: groupby doesn't distinguish between different kinds of null values,open,rhshadrach,2022-09-09 04:25:57+00:00,8,4
+48488,ENH: df.compare should have tolerances,open,tehunter,2022-09-09 19:46:34+00:00,1,1
+48560,ENH: select from a MultiIndex using a list of composite keys,open,arengel,2022-09-15 01:50:49+00:00,2,4
+48657,BUG: indexing with `at` and  Multi-index gives unexpected error,open,lschwetlick,2022-09-20 11:11:09+00:00,3,3
+48675,"ENH: Support `Resampler.mean(engine=""numba"")`",open,donghyyun,2022-09-21 08:11:12+00:00,2,3
+48765,BUG: df.plot(subplots=False) not drawing as expected,open,mrfrizzz,2022-09-24 21:12:41+00:00,4,2
+48781,ENH: add errors='coerce' to DataFrame.astype,open,joooeey,2022-09-26 09:52:34+00:00,7,4
+48806,BUG: Bar plot with integer index does not place bars at index positions which makes xlim fail,open,cfblaeb,2022-09-27 09:39:12+00:00,0,2
+48828,CI: add minimal requirements file,open,MarcoGorelli,2022-09-28 09:00:27+00:00,11,1
+48858,BUG: Bar chart is not consistent in its color management when plotting Series or single column DataFrame,open,jlandercy,2022-09-29 13:26:30+00:00,2,3
+48883,BUG: DataFrame with empty categorical column saved as parquet is not correcly read with pyarrow engine,open,julienT-livejourney,2022-09-30 13:02:59+00:00,3,2
+48983,ENH: allow pct change to generate ghost dates to avoid missing values,open,DanielGoncalves47264,2022-10-07 08:33:15+00:00,8,1
+48986,"ENH: Allow hierarchical sorting on MultiIndex, with multiple functions assigned to key",open,DanielGoncalves47264,2022-10-07 10:14:58+00:00,1,3
+48998,Copy-on-Write (PDEP-7) follow-up overview issue,open,jorisvandenbossche,2022-10-07 17:20:14+00:00,3,2
+49196,BUG: result_type=expand seems to behave exactly like result_type=None,open,mvashishtha,2022-10-20 04:47:12+00:00,0,2
+49199,BUG: Incorrect result for Timestamp.ceil during clock change,open,torfsen,2022-10-20 09:05:59+00:00,4,3
+49215,API: single-level MultiIndex vs Index behavior mismatch,open,jbrockmendel,2022-10-20 20:13:10+00:00,4,3
+49275,Information for new contributors,open,noatamir,2022-10-24 11:59:27+00:00,9,3
+49281,"BUG: Series(dt64_data, dtype=tzaware) vs Series(dt64_data).astype(tzaware)",open,jbrockmendel,2022-10-24 18:30:03+00:00,0,5
+49325,BUG: PerformanceWarning when merging dataframes with multiindex columns and indicator option,open,fjaragones,2022-10-26 07:23:17+00:00,0,4
+49510,ENH: Parameter `keep_equal` in `.compare(...)` method should not rely on the `keep_shape` parameter,open,it176131,2022-11-03 21:20:30+00:00,3,2
+49516,BUG: Full outer of single index dataframe on multi-index dataframe behavior not as expected,open,david6l34,2022-11-04 08:51:16+00:00,0,3
+49543,API: Consolidate groupby as_index and group_keys,open,rhshadrach,2022-11-05 12:40:41+00:00,12,3
+49553,ENH: Expose date parsing arguments in `read_html` function,open,csala,2022-11-06 07:28:13+00:00,3,3
+49567,"BUG: `DatetimeIndex.floor` works, but `.ceil` does not, during a DST-changeover",open,rwijtvliet,2022-11-07 17:06:59+00:00,2,2
+49585,"BUG: Series read_json tries to convert all column values to dates even when using keep_default_dates=True, if one column has an na value",open,efagerberg,2022-11-08 18:26:36+00:00,13,2
+49623,BUG: Column of Lists becomes Column of ndarray after writing to feather or parquet formats,open,Mostly-BSD,2022-11-10 17:58:50+00:00,3,2
+49697,BUG: Resampling to monthly/quarterly/yearly ignores offset parameter,open,rwijtvliet,2022-11-14 14:30:46+00:00,4,3
+49756,BUG: Validate All Py_* Functions in C Extensions check for NULL,open,WillAyd,2022-11-17 21:48:39+00:00,4,1
+49767,BUG: setting dtype='timestamp[ns][pyarrow]' removes precision from strings,open,MarcoGorelli,2022-11-18 10:45:24+00:00,7,4
+49816,ENH: Do not require to sort entire DF if `by` option used in `merge_asof`,open,filippzorin,2022-11-21 15:32:21+00:00,3,3
+49862,BUG: read_csv does not comply with the to_csv format (no support of df.columns.names),open,GergelyMincsovicsPhilips,2022-11-23 10:07:09+00:00,6,3
+49867,BUG: `pd.Index.str.split` has an unexpected return type with `expand=True`,open,erezinman,2022-11-23 16:21:04+00:00,6,3
+49878,BUG: groupby rolling apply giving strange index,open,fakio,2022-11-23 23:40:10+00:00,9,4
+49972,BUG: Cannot use .loc to set a ndarray as the value of an empty dataframe,open,LouisLU9911,2022-11-30 09:04:35+00:00,1,3
+49998,DEV: reduce the size of the dev environment.yml,open,jorisvandenbossche,2022-12-01 21:38:38+00:00,26,3
+50099,BUG: `DataFrame.dtypes` doesn't include backend for `string` columns,open,jrbourbeau,2022-12-07 01:48:14+00:00,3,4
+50244,BUG: assign with apply over axis=1 sometimes fails when the DataFrame has zero rows,open,cf-vrgl,2022-12-13 21:48:16+00:00,14,3
+50298,BUG: Timespan.timestamp() surprisinly different from datetime.datetime.timestamp() for naive timestamps,open,johann-petrak,2022-12-16 16:11:16+00:00,5,3
+50315,BUG: Rank on Rolling window not correct when using FixedForwardWindowIndexer,open,jenko,2022-12-17 15:19:22+00:00,2,2
+50390,ENH: Rolling with window=offset and step=offset,open,harrylojames,2022-12-22 09:50:05+00:00,1,3
+50456,BUG: JSON serialization with orient split fails roundtrip with MultiIndex,open,datapythonista,2022-12-28 05:33:02+00:00,29,2
+50492,"ENH: ""one-to-one"" validation in left join should ignore right side non unique that are not in left",open,alonme,2022-12-29 21:06:22+00:00,2,3
+50508,BUG: xaxis formatter receives index instead of values,open,gonzalobg,2022-12-30 17:58:57+00:00,2,2
+50583,BUG: GroupBy aggregation changes dtype of boolean column,open,mfortin-adata,2023-01-05 14:55:31+00:00,2,4
+50597,DEPR: With a tuple index `df.loc[key]` selects a row when `key` is a subclass of tuple,open,dicristina,2023-01-06 01:45:42+00:00,0,2
+50673,API/BUG: pd.concat doesn't copy indexes if with axis=1 and copy=True when they are the same,open,lithomas1,2023-01-11 00:17:57+00:00,3,3
+50709,ENH: Disallow to_csv to download and write to in-memory stream when http url is provided,open,ali-cetin-4ss,2023-01-12 15:46:35+00:00,0,3
+50711,Proper support of nullable dtypes as the Categorical dtype,open,Dr-Irv,2023-01-12 17:30:07+00:00,9,3
+50767,ENH: Change ExtensionOpsMixin behaviour to not add new operator method if one is already defined on the ExtensionArray class,open,Finndersen,2023-01-16 02:40:16+00:00,13,3
+50845,BUG: Duplicate columns get duplicated in DataFrame.align,open,rhshadrach,2023-01-18 22:14:22+00:00,4,3
+50894,Datetime parsing (PDEP-4): should those changes apply to DatetimeIndex(strings) as well?,open,jorisvandenbossche,2023-01-20 13:56:56+00:00,3,1
+50923,BUG:  Various pandas.api.types.is_*_dtype functions fail with ExtensionDtype as an argument,open,Dr-Irv,2023-01-21 14:18:37+00:00,6,3
+51130,BUG: axis=None when given as a parameter of skew behaves differently when used in combination with groupy,open,marenwestermann,2023-02-02 20:33:18+00:00,1,3
+51156,BUG: Chained loc indexing reversal on dataframe with datetime index has different results than on dataframes with other index types,open,ChrisDarley,2023-02-04 03:59:24+00:00,4,3
+51248,ENH: Support default protocol option,open,KeerthiYandaOS,2023-02-08 21:46:42+00:00,3,3
+51252,BUG: to_excel inserts invalid data if a level in a MultiIndex is None,open,musshorn,2023-02-08 23:19:42+00:00,6,3
+51256,"BUG: After running `to_timestamp` on `Series` with `PeriodIndex`, frequency information is lost",open,j-bennet,2023-02-09 01:29:05+00:00,4,3
+51285,BUG: first('1M') for series starting at midnight beginning of month ends at midnight on the last day of the month,open,mvashishtha,2023-02-10 06:21:23+00:00,2,2
+51364,PERF: parallelize libjoin calls,open,jbrockmendel,2023-02-13 18:58:23+00:00,16,3
+51372,ENH: `merge_asof` should support MultiIndex,open,ddrinka,2023-02-14 01:07:10+00:00,0,3
+51386,API: Series.__setitem__ with Series value,open,jbrockmendel,2023-02-14 17:23:37+00:00,5,3
+51400,BUG: Undefined behavior of Series.str.split,open,YarShev,2023-02-15 11:21:17+00:00,4,2
+51503,NotImplementedError: method backfill not yet implemented for IntervalIndex,open,ValueRaider,2023-02-20 17:30:31+00:00,13,3
+51532,BUG: pd.cut precision doesn't work as expected,open,Gabriel-Kissin,2023-02-21 12:39:10+00:00,4,2
+51534,ENH: pd.cut closed intervals,open,Gabriel-Kissin,2023-02-21 13:56:43+00:00,5,3
+51563,BUG: Multiples of QuarterOffset not respected by Grouper.,open,aulemahal,2023-02-22 21:10:16+00:00,2,3
+51569,BUG: read_fwf modifies / corrupts object (string) whitespace data,open,RonaldBarnes,2023-02-22 23:10:47+00:00,7,2
+51576,ENH: `pivot_wider/longer()` as wrapper for `melt()` and `pivot()`,open,corriebar,2023-02-23 09:10:13+00:00,8,3
+51646,ENH: Support for fill/nearest indexers for non-unique indexes,open,mx781,2023-02-26 10:55:31+00:00,1,3
+51666,BUG: concat behaves differently for some non-unique indexes: Reindexing only valid with uniquely valued Index objects,open,ddxv,2023-02-27 06:03:26+00:00,4,2
+51668,ENH: Implement dplyr::glimpse() in pandas,open,Holer90,2023-02-27 10:08:30+00:00,12,3
+51737,"BUG: with mode.dtype_backend='pyarrow', convert_dtypes doesn't convert indexes",open,rachtsingh,2023-03-02 06:09:34+00:00,5,2
+51744,BUG: clipboard does not work on wayland,open,jcorbin,2023-03-02 14:26:57+00:00,2,3
+51751,API: Should groupby.rolling be treated as a transform,open,rhshadrach,2023-03-03 02:54:13+00:00,16,4
+51752,BUG: converting a `string[pyarrow]` column to `category` triggers an error in `to_parquet`,open,j-bennet,2023-03-03 04:11:45+00:00,6,4
+51757,BUG: `DataFrameSubClass.groupby()` doesn't use methods of subclass,open,AdamOrmondroyd,2023-03-03 11:54:51+00:00,1,3
+51796,method `df.merge` is resetting the index,open,aviadr1,2023-03-05 10:01:06+00:00,4,1
+51830,ENH: Read first n_rows of Parquet File,open,Kalaweksh,2023-03-07 22:51:13+00:00,1,2
+51872,BUG: pd.DataFrame.from_dict with a numpy masked array of dtype=object produces NaN instead of None.,open,nsthorat,2023-03-09 22:30:16+00:00,6,4
+51939,BUG: `any()` and `all()` raise with extension strings,open,jrbourbeau,2023-03-13 21:34:46+00:00,10,4
+51959,BUG: Result datatype is object when concatting decimals of different scales with pyarrow backend.,open,rohanjain101,2023-03-14 04:48:14+00:00,7,5
+51994,BUG: fixed-length string arrays are not recognised as bytes on instantiation,open,gszep,2023-03-15 17:30:49+00:00,5,5
+52011,BUG: ```mean()``` would convert the type of column from decimal to float,open,SingleCloud,2023-03-16 02:47:54+00:00,7,4
+52056,BUG: Pyarrow scalars inferred as object dtype with arrow backend enabled whwn assigning a new column,open,rohanjain101,2023-03-17 17:41:58+00:00,2,3
+52099,BUG:  Quantile function only works when Categorical contains NA-values.,open,DekwoKybon,2023-03-21 09:37:19+00:00,7,4
+52102,ENH: Enable using a boolean `loc` in a non-boolean index,open,alonme,2023-03-21 13:26:01+00:00,16,3
+52110,"DEPR: NDFrame.to_period, to_timestamp, tz_localize, tz_convert",open,jbrockmendel,2023-03-21 22:43:59+00:00,4,6
+52140,API: make the func in Series.apply always operate on the Series,open,topper-123,2023-03-23 18:33:34+00:00,42,1
+52147,BUG: df.clip does not handle inverted lower/upper bounds consistently ,open,jkew,2023-03-23 22:52:44+00:00,2,3
+52175,BUG: TypeError: 'dict_values' object is not subscriptable on updating multiple rows in a single column,open,kepricon,2023-03-24 19:05:02+00:00,3,2
+52196,"API: In Series.map, change the default value for na_action to ""ignore""""",open,topper-123,2023-03-25 11:34:33+00:00,0,5
+52283,BUG: `pd.isnull` treats `list` and `tuple` input differently,open,jrbourbeau,2023-03-29 19:47:13+00:00,7,2
+52490,ENH: Add conda subpackages corresponding to pip extras,open,jamesmyatt,2023-04-06 14:26:57+00:00,7,2
+52493,"BUG: `pd.read_csv(io.StringIO(""a\nNone"")).a[0]` is `'None'` on pandas 1 but `NaN` on pandas 2",open,graingert,2023-04-06 16:03:38+00:00,10,2
+52508,ENH: Try both dayfirst and monthfirst in pd.to_datetime,open,LeoGrin,2023-04-07 10:03:55+00:00,5,4
+52510,CoW: Investigate copy=False internally in Series constructor,open,phofl,2023-04-07 11:29:47+00:00,1,1
+52576,BUG: describe does not distinguish between Int64 and int64,open,phofl,2023-04-10 20:09:41+00:00,2,5
+52579,BUG: Axial inconsistency of pandas.diff,open,psads-git,2023-04-10 20:13:42+00:00,4,2
+52593,BUG: Cannot convert existing column to categorical,open,Zahlii,2023-04-11 12:43:27+00:00,20,4
+52597,DEPR: masking fallback in binary operations,open,jbrockmendel,2023-04-11 15:42:18+00:00,4,4
+52617,BUG: Assigning S-typed to df column yields different dtype than passing via dict to the constructor,open,zbs,2023-04-12 02:28:51+00:00,2,4
+52624,ENH: pandas.core.groupby.SeriesGroupBy.apply allow raw argument,open,PaleNeutron,2023-04-12 12:57:45+00:00,4,3
+52654,BLD/DISC: Decreasing build/distribution size,open,jbrockmendel,2023-04-13 14:55:54+00:00,9,2
+52656,BUG: .loc sometimes does not swap columns in multi-index dataframes,open,LoicCousin,2023-04-13 15:50:18+00:00,1,3
+52715,BUG: to_sql with Oracle ,open,ViVe-IT,2023-04-18 08:06:57+00:00,3,2
+52721,ENH: HTML repr for groupby dataframe and series,open,JulianWgs,2023-04-18 13:21:53+00:00,0,3
+52798,ENH: specify a start and end row for `read_json` when `lines=True`,open,baggiponte,2023-04-20 09:41:25+00:00,2,3
+52799,BUG: `clip` raises when using extension array dtypes,open,bollard,2023-04-20 09:51:15+00:00,1,2
+52823,BUG: CoW and np.asarray leads to surprising issues,open,bashtage,2023-04-21 08:08:05+00:00,9,2
+52825,BUG: Rows are not inserted into DataFrame from lists of one element in v2.0,open,n-splv,2023-04-21 10:08:31+00:00,5,5
+52895,BUG: int Overflow with DateFormatter,open,joooeey,2023-04-24 14:08:02+00:00,17,3
+52932,ENH: kwargs for Index.map like for Series.apply,open,mousey92,2023-04-26 13:46:54+00:00,1,5
+52965,BUG:  dtype changes when assigning on a slice or list of labels with .loc or iloc,open,arnaudlegout,2023-04-27 15:45:48+00:00,12,3
+52967,ENH: switch to copy=False by default when DataFrame is constructed from dict of Series/Index for CoW,open,phofl,2023-04-27 19:47:39+00:00,2,5
+52994,DEPR: pandas.io,open,rhshadrach,2023-04-29 01:54:01+00:00,3,3
+53008,BUG: partitioning parquet by pyarrow.date32 fails when reading,open,alippai,2023-04-30 00:56:49+00:00,14,5
+53011,BUG: read_parquet converts pyarrow list type to numpy dtype,open,danielhanchen,2023-04-30 10:27:20+00:00,38,3
+53052,ENH: Filter options for rolling windows and non-overlapping windows,open,BGameiro2000,2023-05-03 10:26:16+00:00,0,2
+53085,API: construction from custom object with __array__ method,open,jbrockmendel,2023-05-04 22:05:14+00:00,2,3
+53095,BUG: assert_index_equal does not consider level order,open,rhshadrach,2023-05-05 02:51:29+00:00,4,4
+53114,BUG: slicing DatetimeIndex with unused and unordered levels gives incorrect results,open,phofl,2023-05-05 22:30:30+00:00,2,4
+53126,BUG: json_normalize does not parse nested lists consistently,open,marickmanrho,2023-05-07 12:11:41+00:00,4,2
+53178,BUG: Problem in assigning multiple items to ListType array members,open,martinschi,2023-05-11 13:23:03+00:00,3,3
+53235,ENH: rolling apply multiple columns or whole dataframe,open,mb-hz,2023-05-15 12:25:11+00:00,13,2
+53245,BUG: DataFrame.plot.hist and Series.plot.hist do not produce the same histogram for the same column,open,trenton3983,2023-05-15 20:49:50+00:00,1,2
+53273,BUG: Possible bug in rolling standard deviation calculation when using custom weights (pandas.core.window.rolling.Window.std),open,jevkus,2023-05-17 15:01:50+00:00,6,3
+53322,"BUG: Series backed with arrow data, isin() returns mismatched result compared with pyarrow.compute.is_in",open,tinadu0806,2023-05-21 00:43:08+00:00,2,4
+53339,"BUG: Errors using to_sql(), read_sql_table() when data contains percent signs",open,philipnye,2023-05-22 16:18:27+00:00,5,2
+53345,BUG: `read_parquet` not preserving type of `partition_cols`,open,galipremsagar,2023-05-22 22:35:41+00:00,2,3
+53410,WEB/DOC: Move not versioned pages from the documentation to the website,open,datapythonista,2023-05-27 10:15:44+00:00,9,3
+53445,DEPR: allowing non-round floats in to_datetime/DatetimeIndex/Timestamp/...,open,jbrockmendel,2023-05-29 22:46:22+00:00,4,3
+53448,BUG: Inconsistent behavior in comparison operators between scalar and series with arrow types,open,rohanjain101,2023-05-30 04:24:59+00:00,7,3
+53521,DEPR: Some dropna behaviors in DataFrame.pivot_table,open,rhshadrach,2023-06-04 16:14:40+00:00,4,4
+53535,BUG: loc-indexing without `MultiIndex` has inconsistent behaviour if subkeys are tuples,open,wence-,2023-06-06 10:55:03+00:00,4,3
+53558,"Should internal usages of sorting with numpy use `kind=""stable""`?",open,mroeschke,2023-06-08 01:36:39+00:00,3,3
+53565,BUG: Reassigning an index in a Series with a 1 dimensional numpy array of length 1 loses dimension. Regression from v 2.0.0,open,lendle,2023-06-08 17:29:07+00:00,4,4
+53568,BUG: groupy sum on string column with NA returns results with inconsistent types,open,ngoldbaum,2023-06-08 18:54:24+00:00,7,6
+53595,ENH: Allowing plotting for non-numeric and non-date datatypes in `DataFrame.hist`,open,Rylie-W,2023-06-10 17:03:02+00:00,0,3
+53599,BUG: on_bad_lines=callable does not invoke callable for all bad lines,open,zoushucai,2023-06-11 05:33:15+00:00,15,3
+53603,BUG: Unexpected behavior of df.rolling(indexer).mean(),open,philippesamuel,2023-06-11 14:43:33+00:00,5,3
+53613,[DEPR]: Remove numeric cross-kind casting in label-based lookup,open,wence-,2023-06-12 08:29:07+00:00,0,4
+53618,ENH/PERF: provide pyarrow engine option for to_csv,open,jorisvandenbossche,2023-06-12 13:53:07+00:00,14,4
+53642,ENH: add Groupby.attrs namespace to access groupby attributes,open,topper-123,2023-06-13 06:56:41+00:00,5,3
+53701,BUG: read_parquet from public parquet file with AWS credentials in environment gives OSError,open,mvashishtha,2023-06-16 19:42:45+00:00,7,3
+53707,BUG: make SeriesGroupBy nlargest and nsmallest behave like other filtrations,open,mvashishtha,2023-06-16 23:41:25+00:00,3,4
+53711,REF/PERF: replace with ArrowEA,open,jbrockmendel,2023-06-17 19:01:58+00:00,1,3
+53719,BUG: is a child element contains NULL this results in a TypeError: 'NoneType' object is not iterable,open,maarten-van-wauwe,2023-06-19 09:46:08+00:00,2,2
+53721,"API: with CoW, should every new Series/DataFrame object also have its own new Index objects?",open,jorisvandenbossche,2023-06-19 11:00:40+00:00,3,3
+53778,DISC: Make all user-facing dtypes ExtensionDtype,open,jbrockmendel,2023-06-21 20:28:33+00:00,1,3
+53915,DEPR: sort=True in DataFrame.unstack and Series.unstack,open,rhshadrach,2023-06-28 18:32:36+00:00,4,2
+53936,ENH: Creating a now Period for a frequency of a multiple unit,open,eumiro,2023-06-29 19:55:14+00:00,2,3
+53966,ENH: Inform on row & column of failed type conversion when parsing CSV files,open,DavidToneian,2023-07-01 19:46:18+00:00,5,4
+53995,BUG: partial indexing a multiindex with repeated keys isn't consistent with desugared version,open,wence-,2023-07-04 12:55:32+00:00,1,3
+53996,DOC: Is the behaviour of setitem with repeated keys defined?,open,wence-,2023-07-04 13:41:52+00:00,6,2
+53999,"ENH: Implement ""Pydantic protocol""",open,Kludex,2023-07-04 15:16:17+00:00,12,3
+54000,BUG: `DataFrame.to_parquet` does not round-trip index dtype,open,randolf-scholz,2023-07-04 16:24:23+00:00,5,3
+54009,BUG: MultiIndex label lookup with empty list indexers inconsistent wrt placement of indexer,open,wence-,2023-07-05 17:21:51+00:00,1,4
+54019,BUG: loc-based slicing on multiindex only sometimes respects order of level indexers,open,wence-,2023-07-06 09:43:19+00:00,3,3
+54057,QST: pandas.DataFrame() converts pyarrow.array() to numpy series,open,yoonghm,2023-07-09 17:49:17+00:00,4,4
+54065,PERF: `agg` is an order of magnitude slower with `pyarrow` dtypes,open,vkhodygo,2023-07-10 12:55:04+00:00,8,3
+54165,ENH: Add option `skipna: bool` to `Series.items()`  / introduce `first_valid_value`,open,randolf-scholz,2023-07-17 14:33:01+00:00,9,2
+54176,BUG: is_list_like returns True even if __iter__ raises an error,open,mroeschke,2023-07-18 01:49:33+00:00,7,1
+54187,ENH: allow `ewm()` to use a DatetimeIndex if `times` isn't provided,open,gsiano,2023-07-19 04:27:33+00:00,0,2
+54204,BUG: Scatter plot has a hardcoded default value,open,pgorczak,2023-07-20 08:18:28+00:00,7,2
+54250,BUG: list output incorrectly reused when calling DataFrame.apply,open,pkch,2023-07-25 09:50:16+00:00,3,3
+54328,"EWMA weighted by time with `adjust=True` is flawed, and `adjust=False` is not supported",open,hleumas,2023-07-31 20:42:37+00:00,15,2
+54333,BUG: rolling window variance with customized window type behaves badly,open,cedricjiang,2023-07-31 22:34:41+00:00,4,2
+54386,BUG (regression): `Enum` (and subclasses) no longer acceptable parameter type for `columns`,open,posita,2023-08-03 14:57:25+00:00,4,3
+54417,BUG: infer_objects doesn't infer arrays with pd.NA in it correctly,open,lithomas1,2023-08-04 19:08:56+00:00,4,4
+54464,BUG: Using tuples to specify single columns in .loc,open,SudhanAnnamalai,2023-08-08 22:25:17+00:00,6,2
+54485,API: Don't add extra attributes to matplotlib axes,open,mroeschke,2023-08-10 17:39:27+00:00,5,2
+54523,ENH: initialising `MultiIndex` with a `dtypes` param,open,attack68,2023-08-13 07:19:40+00:00,1,3
+54551,BUG: pandas.read_excel方法，在读取有公式的格子时，读取值为0,open,wangxiya,2023-08-15 12:07:07+00:00,6,2
+54556,Add parameter of bias or ddof to DataFrame.skew(),open,Alain-Godo,2023-08-15 15:50:09+00:00,13,2
+54604,BUG: ewm times param incompatible with ignore_na=True (misleading result),open,wesleykchen,2023-08-17 18:25:57+00:00,1,2
+54638,ENH: allow writing series to parquet file,open,lcrmorin,2023-08-19 07:53:05+00:00,10,4
+54657,ENH: let .dt.isocalendar() return float64 in presence of NaT,open,kmuehlbauer,2023-08-21 06:56:28+00:00,6,3
+54668,API: Make searchsorted raise TypeError on mismatched types,open,mroeschke,2023-08-21 18:16:38+00:00,4,2
+54702,BUG: `pd.Timestamp()` only raises for nonexistent times when instantiated using str `ts_input`,open,leonoverweel,2023-08-23 04:26:09+00:00,2,3
+54708,BUG: `read_html()` extracts only a single link from cells even if there are multiple in the same cell.,open,kyoungrok0517,2023-08-23 12:52:43+00:00,4,2
+54714,ENH: Include a parameter for repeated sampling in `df.sample`,open,joelostblom,2023-08-23 16:58:30+00:00,4,2
+54790,PDEP-6: special case (allow) upcasting to float when setting NaN in interval[integer] series,open,MarcoGorelli,2023-08-28 09:35:36+00:00,0,2
+54792,"TRACKER: new default String dtype (pyarrow-backed, numpy NaN semantics)",open,jorisvandenbossche,2023-08-28 09:47:08+00:00,20,3
+54861,ENH: Split assert_frame_equal's check_exact flag for floats and integers,open,kcwerther,2023-08-29 19:25:01+00:00,0,3
+54900,BUG: New versions of numpy breaks log/where using pandas series,open,rikardn,2023-08-31 14:25:32+00:00,1,3
+54906,DEPR: deprecate element-wise operations in (Series|DataFrame).transform,open,topper-123,2023-08-31 16:22:02+00:00,12,3
+54907,BUILD: missing test data in 2.1.0 sdist/install,open,mgorny,2023-08-31 17:08:42+00:00,26,2
+54992,BUG: pandas groupby.apply return type changes depending on number of unique groupkeys for same custom-function,open,jakobhenninghannibalsen,2023-09-04 08:55:59+00:00,12,3
+55023,API: Is pandas.util public?,open,twoertwein,2023-09-06 00:13:07+00:00,2,2
+55036,ENH: read_html(): large colspan values cause unreasonable memory allocations,open,guseggert,2023-09-06 19:34:00+00:00,1,3
+55038,"ENH: Extending the `orient=""table""` option to all Table Schema types",open,loco-philippe,2023-09-06 21:19:37+00:00,0,2
+55083,DOC: resizable sidebar (visual enhancement proposal),open,jablka,2023-09-10 09:34:20+00:00,4,1
+55110,BUG: Subplot data is lost when sharex=True and latter DatetimeIndex has higher frequency,open,jluttine,2023-09-12 14:47:48+00:00,6,2
+55114,BUG: round not functioning as expected,open,galipremsagar,2023-09-13 00:47:46+00:00,4,2
+55117,QST: Why merge() output index value to a column?,open,ericpai,2023-09-13 06:33:42+00:00,1,2
+55126,BUG: Unexpected behavior when a DataFrame has MultiIndex columns and non-unique index,open,jonmooser,2023-09-13 18:32:04+00:00,2,3
+55140,BUG: Inconsistent Series constructor behavior ndarray-vs-DTA,open,jbrockmendel,2023-09-14 23:03:12+00:00,0,3
+55141,BUG: setting tuple key on Series with flat Index,open,jbrockmendel,2023-09-14 23:10:22+00:00,1,3
+55142,BUG: DataFrame.explode() does not gracefully handle tuple arguments,open,BenjaminHelyer,2023-09-15 01:57:40+00:00,6,2
+55169,BUG: Pandas column rename function now working for multilevel columns,open,DavidKingGH,2023-09-16 15:25:11+00:00,8,3
+55194,BUG: `DataFrame.var()` with `axis=1` returns `object` Series instead of `float64` Series?,open,itholic,2023-09-19 07:11:15+00:00,4,3
+55196,BUG: ExcelWriter set_column with num_format datetime doesn't work (but it works for xlsxwriter),open,lrisch,2023-09-19 09:05:20+00:00,12,3
+55204,ENH: `rsuffix` parameter of `pandas.DataFrame.join` should also accept list,open,loikein,2023-09-19 17:16:08+00:00,1,3
+55225,"ENH: Series.reset_index() should support ""names"" argument just like DataFrame.reset_index() does",open,toobaz,2023-09-21 07:19:06+00:00,7,2
+55226,ENH: Support for list of formats in pd.to_datetime(),open,NickiForte,2023-09-21 09:46:50+00:00,4,4
+55261,ENH: Respect observed=False in groupby for non-categoricals,open,rhshadrach,2023-09-24 12:33:27+00:00,0,3
+55284,BUG: resample('MS') may introduce trailing empty windows,open,MarcoGorelli,2023-09-25 15:04:09+00:00,0,3
+55305,"BUG: ValueError: Buffer dtype mismatch, expected 'intp_t' but got 'long long' on ARMv7 32 bit",open,scinteeb,2023-09-27 05:58:07+00:00,29,3
+55308,BUG: Indexing by frozendict not allowed,open,caneff,2023-09-27 16:11:12+00:00,3,2
+55385,ENH: Make performance warnings opt-in and more noisy,open,rhshadrach,2023-10-03 21:34:06+00:00,18,4
+55400,BUG: To/read parquet with None values in partition cols fail,open,TanguyLe,2023-10-04 14:06:18+00:00,1,3
+55422,BUG: Inconsistent dtype behavior between read_csv and convert_dtypes with pyarrow backend for datetime,open,koizumihiroo,2023-10-06 09:20:07+00:00,6,4
+55425,"`set` allowed for `index` argument in `Series`, `index` and `columns` for `DataFrame.from_records()`",open,Dr-Irv,2023-10-06 13:25:59+00:00,7,3
+55426,REF/API: EA formatting methods,open,jbrockmendel,2023-10-06 16:20:45+00:00,6,2
+55461,TST: Standardize GitHub references,open,rhshadrach,2023-10-09 20:44:27+00:00,17,3
+55481,BUG: to_csv with chunksize mismatched formatting of dt64,open,jbrockmendel,2023-10-10 23:35:06+00:00,8,3
+55490,BUG:  .to_json() of periode_range gives  OverflowError: Maximum recursion level reached,open,IbHansen,2023-10-11 19:30:11+00:00,6,3
+55508,BUG: xticks in bar plot breaks plot,open,gdementen,2023-10-13 14:45:35+00:00,4,2
+55544,BUG: to_json and then read_json goes wrong for categories created by the cut operation,open,harmbuisman,2023-10-16 15:29:14+00:00,8,4
+55559,BUG: pd.json_normalize outputs meta argument as list,open,WillAyd,2023-10-17 13:05:40+00:00,1,2
+55632,DOC: Provide a public place for users to link to our documentation,open,phofl,2023-10-22 19:24:41+00:00,28,1
+55649,"BUG: Data type is float64 when Dataframe is initialized with array of shape (0, 0) ",open,GianlucaFicarelli,2023-10-23 16:34:54+00:00,6,4
+55731,BUG: pd.read_parquet with first batch full of Nones leads to exception,open,Meehai,2023-10-27 15:22:50+00:00,7,2
+55801,BUG: Creating a `pandas.DataFrame` affects `warnings` filters,open,anmyachev,2023-11-02 14:32:13+00:00,6,2
+55840,BUG: `.unstack()` malfunctions for triple Indices???,open,kwhkim,2023-11-06 04:14:23+00:00,6,2
+55852,Have read_json serialize directly to Arrow arrays,open,WillAyd,2023-11-06 19:45:04+00:00,5,3
+55854,"ENH: Expose PEP249 DB API ""rowcount"" in read_sql_query iterator",open,gwerbin,2023-11-06 22:40:50+00:00,1,3
+55881,ENH: Streaming StataWriter,open,FlipperPA,2023-11-08 13:50:10+00:00,6,2
+55905,API/DOC: Add `NumpyEADtype` to the public API,open,mroeschke,2023-11-10 00:59:42+00:00,2,3
+55909,BUG: DateOffset with non-integer days is not working anymore,open,SergejKr,2023-11-10 08:04:05+00:00,4,2
+55935,PDEP-6 (setitem casting): Clarify how do decide when a setitem would upcast (and thus error in the future) or not,open,jorisvandenbossche,2023-11-13 10:46:14+00:00,1,1
+55973,ENH: read parquet files in chunks using to_parquet and chunksize,open,match-gabeflores,2023-11-15 15:23:18+00:00,13,3
+56096,BUG: Unexpected typecast in Series.add with integer fill_value,open,davidkleiven,2023-11-21 09:44:59+00:00,2,4
+56132,BUG: assert_series_equal raising about class difference when check_exact=True,open,MarcoGorelli,2023-11-23 14:34:43+00:00,13,3
+56213,BUG: inconsistency in freq of DatetimeIndex when converting PeriodIndex.to_timestamp,open,natmokval,2023-11-27 22:22:13+00:00,3,3
+56240,BUG: calendar day date_range AmbiguousTimeError with unambiguous DST boundaries,open,JRDetwiler,2023-11-29 17:25:00+00:00,0,4
+56304,ENH: Allow to_json for DataFrame combine orient='values' with lines=True,open,jehugaleahsa,2023-12-03 01:18:43+00:00,2,2
+56322,"BUG: `Series` type as first item from list ,in new Dataframe disallows the assignment of `dicts` with same stracture",open,NikosGour,2023-12-04 15:59:47+00:00,3,3
+56366,BUG: Can not select in MultiIndex with NaN,open,moi90,2023-12-06 18:17:07+00:00,7,5
+56367,BUG: Merges erroneously match integer join keys between `int64` and `uint64` when using values >= 2**53,open,wence-,2023-12-06 18:20:44+00:00,4,5
+56396,BUG: read_csv with pyarrow engine treats newlines in quotes as newline when they should be ignored,open,greerreNFL,2023-12-08 04:58:12+00:00,3,4
+56454,"BUG: left merge where right frame has different dtype key column has mismatching result dtypes compared to a ""reversed"" right merge",open,wence-,2023-12-11 12:02:26+00:00,5,2
+56456,BUG: ChainedAssignmentError for CoW not working for chained inplace methods when passing `*args` or `**kwargs`,open,jorisvandenbossche,2023-12-11 13:30:38+00:00,1,2
+56460,BUG: bar a line plots are not aligned on the x-axis/xticks,open,diegodebrito,2023-12-11 19:31:04+00:00,14,2
+56498,ENH: `DataFrame.assign` allow passing dictionary directly,open,randolf-scholz,2023-12-14 15:18:12+00:00,0,2
+56532,ENH: Add limit_area to Resample.ffill and Resample.bfill,open,rhshadrach,2023-12-17 16:21:24+00:00,6,3
+56533,ENH: Add limit_area to groupby.ffill/bfill,open,rhshadrach,2023-12-17 16:24:38+00:00,0,5
+56551,BUG: `read_sql()` does not handle `date` nor `time` datatypes correctly when using pyarrow (but works for `datetime`),open,fdcastel,2023-12-18 19:20:01+00:00,5,3
+56553,ENH: Allow to set axis name in pd.concat,open,mullimanko,2023-12-18 20:57:20+00:00,2,3
+56566,BUG: Inconsistent behavior while constructing a Series with large integers in a int64 masked array,open,MridulS,2023-12-19 16:14:11+00:00,3,4
+56596,DEPR: List of deprecations to be removed in 4.0,open,phofl,2023-12-22 09:58:32+00:00,2,1
+56618,ENH: Add option to use absolute value in pct_change,open,Nick-Git2,2023-12-25 16:44:53+00:00,25,2
+56629,BUG: inconsistent behaviour of 'to_timedelta' for float 'arg' and different 'unit',open,miccoli,2023-12-27 00:14:06+00:00,5,2
+56673,BUG: Can't cast pyarrow floats to ints,open,mattharrison,2023-12-29 00:07:04+00:00,1,4
+56679,"BUG: Empty list passed to `Series` returns `object` dtype, but via `DataFrame` returns `float64`",open,galipremsagar,2023-12-29 15:25:50+00:00,9,5
+56696,DOC: Cheat Sheet of Pandas is not present on homepage of Pandas docs website.,open,Vishesh-Pandey,2024-01-02 06:18:20+00:00,4,1
+56697,BUG: `SeriesGroupBy.plot` does not respect `cmap` parameter,open,matteosantama,2024-01-02 15:55:27+00:00,11,3
+56705,BUG: `RollingGroupby.agg` returns no columns when column selected in list is one of the groupby columns,open,hsorsky,2024-01-02 23:35:07+00:00,5,3
+56729,DEPR: EA._pad_or_backfill not having a limit_area argument,open,rhshadrach,2024-01-04 03:26:47+00:00,0,3
+56798,"BUG: ""str.contains"" match groups UserWarning discourages best practices & slows performance",open,bionicles,2024-01-09 12:09:15+00:00,3,2
+56874,DOC: Private-looking symbols in the public API?,open,twoertwein,2024-01-14 16:20:00+00:00,12,2
+56940,BUG: error indexing non-nanosecond datetime outside of nanosecond datetime range,open,arfriedman,2024-01-18 10:52:20+00:00,2,2
+56946,API: Consistently support `numeric_only` in groupby ops,open,rhshadrach,2024-01-18 22:46:38+00:00,3,2
+56959,BUG: Inconsistent stream processing between read_excel and read_csv,open,jf2,2024-01-19 12:13:23+00:00,2,2
+56965,BUG: groupby().groups and .indices always treat as_index as True,open,mvashishtha,2024-01-19 18:48:51+00:00,4,3
+56994,BUG: Assignment of pyarrow arrays yields unexpected dtypes,open,WillAyd,2024-01-21 15:00:52+00:00,23,4
+57054,BUG: Selecting columns from a DataFrame affects display of warnings,open,EBurtonRod,2024-01-24 14:28:43+00:00,2,3
+57177,"ENH: Expose integer formatting also for default display, not only styler",open,enryH,2024-01-31 16:29:42+00:00,15,3
+57191,ENH: deprecate reading from clipboard only supports utf-8 encoding,open,PaleNeutron,2024-02-01 05:41:04+00:00,1,3
+57213,BUG: to_numeric loses precision when converting decimal type to integer,open,sfc-gh-aalam,2024-02-02 18:34:30+00:00,5,2
+57264,BUG: pandas.tseries.offsets.Second() division,open,famenzel,2024-02-05 17:56:03+00:00,3,3
+57267,BUG: Series attrs disappear after modifcation to the DataFrame that contains them.,open,lendres,2024-02-05 20:21:47+00:00,5,2
+57291,BUG: pd.merge has unexpected behaviour when joining on index / column,open,sledtester,2024-02-07 10:49:40+00:00,5,2
+57312,BUG: `sort_values` should have consistent behavior irrespective of the number of sort columns,open,arpit-goel,2024-02-09 09:05:03+00:00,6,2
+57411,BUG: read_parquet gives TypeError if dtype is a pyarrow list,open,kinianlo,2024-02-14 00:37:46+00:00,9,3
+57453,BUG: Inconsistent handling of named column indices in to_csv() and read_csv().,open,normanius,2024-02-16 13:48:26+00:00,4,3
+57531,BUG: `sort_values` is sorting the index too when `ignore_index=False`,open,galipremsagar,2024-02-20 16:51:06+00:00,1,2
+57549,BUG: .rolling-method is not working properly when called with a timedelta,open,malte-fu,2024-02-21 14:44:04+00:00,14,2
+57572,ENH: Add Rich formatting support to Pandas object displays with `__rich_console__` method,open,dwreeves,2024-02-22 20:48:18+00:00,11,3
+57596,BUG: Unexpected behaviour when inserting timestamps into Series,open,KowalMar,2024-02-24 10:31:34+00:00,6,3
+57645,BUG: Cannot use numpy FLS as indicies since pandas 2.2.1,open,jday1,2024-02-27 14:38:26+00:00,8,2
+57656,BUG: groupby.apply respects as_index=False if and only if group_keys=True,open,mvashishtha,2024-02-28 01:41:57+00:00,3,4
+57660,BUG: to_sql fails for Oracle BLOB columns,open,turbofart,2024-02-28 12:56:20+00:00,0,3
+57661,BUG: Transform() function returns unexpected results with list,open,J-ZW-Wang,2024-02-28 15:35:57+00:00,3,4
+57676,BUG: `join` with `list` does not behave like singleton,open,ilan-gold,2024-02-29 10:03:33+00:00,8,2
+57709,BUG: Boxplot does not apply colors set by Matplotlib rcParams for certain plot elements,open,thetestspecimen,2024-03-02 23:04:34+00:00,2,3
+57748,"ENH: No longer always show hour, minute and second components for pd.Interval ",open,ClaireDons,2024-03-06 10:39:28+00:00,2,3
+57750,"BUG: .loc operation cannot locate existing index when having single string as index for dataframe ('string',)",open,carlonlv,2024-03-06 16:59:06+00:00,4,4
+57773,BUG: to_parquet on column containing StringArray objects fails,open,paavanb,2024-03-07 22:50:44+00:00,2,4
+57794,DEPR: rename `startingMonth` to `starting_month` (argument in BQuarterBegin),open,MarcoGorelli,2024-03-10 08:13:29+00:00,2,2
+57810,BUG: pd.json_normalize improvement,open,slavanorm,2024-03-11 16:36:25+00:00,1,2
+57840,"BUG: pyarrow.Array.from_pandas converts empty timestamp[s][pyarrow, UTC] pandas Series to ChunkedArray, not TimestampArray",open,Wainberg,2024-03-14 15:09:17+00:00,1,4
+57923,BUG: Inconsistent implicit conversion of 1-arrays inside data frames,open,erezinman,2024-03-20 00:03:07+00:00,2,3
+57944,BUG: read_csv() raises IndexError when dict supplied as dtype uses integer keys of same sign,open,EsmeMaxwell,2024-03-21 01:21:12+00:00,6,2
+57949,BUG: Unable to use CustomBusinessDays in a MultiIndex,open,cokelid,2024-03-21 15:34:53+00:00,2,4
+57989,BUG:  CONTAINS_OP run on pd.NA results in pd.NAType.__bool__ call,open,filip-komarzyniec,2024-03-25 00:52:11+00:00,8,2
+58092,BUG: PeriodIndex to DatetimeIndex fail or have wrong/no frequency,open,benHeid,2024-03-31 10:09:07+00:00,1,5
+58124,BUG: Inconsistent `RollingGroupby` Behaviour,open,hsorsky,2024-04-02 20:52:41+00:00,1,4
+58141,ENH: Consistent naming conventions for string dtype aliases,open,WillAyd,2024-04-03 20:39:48+00:00,18,3
+58153,BUG: sort_values() with `key` not working on categorical column,open,BelaNeuendorf,2024-04-05 07:34:28+00:00,4,3
+58182,ENH: Allow multi-column sorting with an `ExtensionArray` of unhashble items,open,wshanks,2024-04-08 17:02:22+00:00,0,2
+58205,BUG: Roundtripping bytes through pandas dataframes leads to data loss,open,maxburke,2024-04-10 00:08:56+00:00,11,3
+58210,"BUG: API Inconsistency between numeric_only and select_dtypes([""number""])",open,WillAyd,2024-04-10 15:19:53+00:00,2,2
+58225,ENH: Should we support aggregating by-frame in DataFrameGroupBy.agg,open,rhshadrach,2024-04-11 21:26:11+00:00,6,4
+58230,different nan handling in to_json() vs to_dict(),open,iuiu34,2024-04-12 09:17:52+00:00,3,3
+58255,BUG: Incorrect behaviour when using `loc` on a resampled time index dataframe,open,jose-moran,2024-04-14 12:32:39+00:00,8,4
+58272,ENH: `FY5253Quarter` to support alternative week allocations,open,GTLangseth,2024-04-16 03:26:43+00:00,1,3
+58278,ENH: Explore SIMDJSON for JSON I/O,open,WillAyd,2024-04-16 13:04:57+00:00,2,2
+58279,ENH: allow pd.merge() variables right_on and left_on to accept pd.Index() array_likes,open,loewenm,2024-04-16 15:00:37+00:00,9,3
+58282,BUG: DataFrameGroupBy.__getitem__ fails with tuples on multi-level column objects,open,tehunter,2024-04-16 21:49:40+00:00,3,4
+58299,REGR?: ExponentialMovingWindow.aggregate raises on main with np.mean,open,twoertwein,2024-04-17 21:34:03+00:00,1,2
+58302,"BUG: .loc with DateTimeIndex allows day first string for stop in slice, but not start",open,WillAyd,2024-04-18 02:14:59+00:00,10,3
+58328,"BUG: incorrect assumption of full-name month format when ""May"" is initial month",open,matthew-brett,2024-04-19 09:24:55+00:00,22,2
+58337,BUG: groupby with as_index=False drops groupings when names collide,open,rhshadrach,2024-04-20 11:50:58+00:00,3,2
+58461,BUG: `read_html` does not properly structure some html table elements (possible `rowspan` or `colspan` issues),open,jowens,2024-04-28 03:33:07+00:00,11,3
+58463,ENH: The parameter `date_format` in `read_csv` ,open,BdR76,2024-04-28 15:21:18+00:00,2,4
+58472,ENH: Support μs Greek small letter mu,open,covracer,2024-04-29 13:43:17+00:00,0,3
+58485,BUG: DataFrame.convert_dtype(convert_integer=True) with int64_t limits throws Warning,open,Tishj,2024-04-30 08:05:35+00:00,10,4
+58503,DISC: Supporting numpy StringDType in Pandas,open,lithomas1,2024-05-01 03:25:55+00:00,7,5
+58529,ENH: include cache in memory_usage,open,GianlucaFicarelli,2024-05-02 13:18:09+00:00,1,2
+58586,BUG: Forcing an int dtype on DataFrame construction raises an odd error,open,amanlai,2024-05-06 08:44:15+00:00,4,2
+58631,"BUG: pd.DataFrame.set_index() detects ""label"" input instead of ""iterator"" when keys argument is a list",open,lucasmouragomes,2024-05-08 08:04:49+00:00,7,2
+58636,"ENH: Allow `select_dtypes(""category"")` to identify `ArrowDtype(pa.dictionary))`",open,nachomaiz,2024-05-08 12:27:50+00:00,2,4
+58648,ENH: Add paramenter `index` to `drop_duplicates` to drop duplicate indices,open,bingbong-sempai,2024-05-09 08:16:30+00:00,10,2
+58743,BUG: 2-sided inplace drop loses freq in DatetimeIndex,open,sam-s,2024-05-16 20:26:31+00:00,5,2
+58806,ENH: Add a Series method which checks whether a Series is constant,open,nathanjmcdougall,2024-05-22 00:15:58+00:00,5,2
+58863,ENH: Flip order of bar chart bars for multi-column data,open,nateGeorge,2024-05-29 20:35:19+00:00,8,2
+58866,BUG: pandas.read_json casts float column to int,open,albertvillanova,2024-05-30 07:32:24+00:00,15,4
+58869,"BUG: Unexpected cast to float for `DataFrame.groupby().agg(engine=""numba"")`",open,willsthompson,2024-05-30 20:24:31+00:00,2,4
+58873,ENH: Support for semi-join on index (subsetting a multi-index dataframe with a subset of the multi-index),open,gwerbin,2024-05-31 14:33:36+00:00,6,3
